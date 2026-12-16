@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Bottom fade over the onboarding phone mockup, into the card's green. -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android" android:shape="rectangle">
+    <gradient
+        android:angle="270"
+        android:endColor="#07392D"
+        android:centerColor="#D907392D"
+        android:startColor="#0007392D" />
+</shape>

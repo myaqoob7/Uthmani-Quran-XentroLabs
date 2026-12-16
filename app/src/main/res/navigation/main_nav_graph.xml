@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/main_nav_graph"
+    app:startDestination="@id/quranFragment">
+
+    <fragment
+        android:id="@+id/quranFragment"
+        android:name="com.uthmani.quran.holyquran.presentation.main.quran.pdfQuran.ui.PdfQuranFragment"
+        android:label="PdfQuranFragment">
+        <action
+            android:id="@+id/action_quranFragment_to_quranDisplayActivity"
+            app:destination="@id/quranDisplayActivity" />
+        <action
+            android:id="@+id/action_quranFragment_to_quranIndexFragment"
+            app:destination="@id/quranIndexFragment"
+            app:enterAnim="@anim/slide_in_right"
+            app:exitAnim="@anim/fade_out_short"
+            app:popEnterAnim="@anim/fade_in_short"
+            app:popExitAnim="@anim/slide_out_right" />
+        <action
+            android:id="@+id/action_quranFragment_to_settingsFragment"
+            app:destination="@id/settingsFragment"
+            app:enterAnim="@anim/slide_in_right"
+            app:exitAnim="@anim/fade_out_short"
+            app:popEnterAnim="@anim/fade_in_short"
+            app:popExitAnim="@anim/slide_out_right" />
+        <action
+            android:id="@+id/action_quranFragment_to_premiumFragment"
+            app:destination="@id/premiumFragment"
+            app:enterAnim="@anim/slide_in_right"
+            app:exitAnim="@anim/fade_out_short"
+            app:popEnterAnim="@anim/fade_in_short"
+            app:popExitAnim="@anim/slide_out_right" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/quranIndexFragment"
+        android:name="com.uthmani.quran.holyquran.presentation.main.quran.pdfQuran.ui.PdfQuranIndexFragment"
+        android:label="PdfQuranIndexFragment">
+        <argument
+            android:name="arg_tab"
+            android:defaultValue="0"
+            app:argType="integer" />
+        <action
+            android:id="@+id/action_quranIndexFragment_to_quranDisplayActivity"
+            app:destination="@id/quranDisplayActivity" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/settingsFragment"
+        android:name="com.uthmani.quran.holyquran.presentation.main.settings.SettingsFragment"
+        android:label="SettingsFragment">
+        <action
+            android:id="@+id/action_settingsFragment_to_languageFragment"
+            app:destination="@id/languageFragment"
+            app:enterAnim="@anim/slide_in_right"
+            app:exitAnim="@anim/fade_out_short"
+            app:popEnterAnim="@anim/fade_in_short"
+            app:popExitAnim="@anim/slide_out_right" />
+        <action
+            android:id="@+id/action_settingsFragment_to_quranDisplayActivity"
+            app:destination="@id/quranDisplayActivity" />
+        <action
+            android:id="@+id/action_settingsFragment_to_premiumFragment"
+            app:destination="@id/premiumFragment"
+            app:enterAnim="@anim/slide_in_right"
+            app:exitAnim="@anim/fade_out_short"
+            app:popEnterAnim="@anim/fade_in_short"
+            app:popExitAnim="@anim/slide_out_right" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/premiumFragment"
+        android:name="com.uthmani.quran.holyquran.presentation.extras.premium.PremiumFragment"
+        android:label="PremiumFragment" />
+
+    <fragment
+        android:id="@+id/languageFragment"
+        android:name="com.uthmani.quran.holyquran.presentation.extras.language.ui.LanguageFragment"
+        android:label="LanguageFragment" />
+
+    <activity
+        android:id="@+id/quranDisplayActivity"
+        android:name="com.uthmani.quran.holyquran.presentation.main.quran.display.QuranDisplayActivity"
+        android:label="QuranDisplayActivity" />
+
+</navigation>

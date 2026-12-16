@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- A Surah, Juz or bookmarked page -->
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:paddingHorizontal="@dimen/list_item_gap_h"
+    android:paddingVertical="@dimen/_4sdp">
+
+    <androidx.constraintlayout.widget.ConstraintLayout xmlns:app="http://schemas.android.com/apk/res-auto"
+        xmlns:tools="http://schemas.android.com/tools"
+        android:id="@+id/item"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@drawable/bg_card"
+        android:paddingVertical="@dimen/_10sdp"
+        android:paddingStart="@dimen/_10sdp"
+        android:paddingEnd="@dimen/_4sdp">
+
+        <com.google.android.material.textview.MaterialTextView
+            android:id="@+id/mtv_count"
+            style="@style/Text.Label"
+            android:layout_width="@dimen/_36sdp"
+            android:layout_height="@dimen/_36sdp"
+            android:background="@drawable/ic_emblem_small"
+            android:gravity="center"
+            android:textColor="@color/accentText"
+            android:textSize="@dimen/_10ssp"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            tools:text="114" />
+
+        <com.google.android.material.textview.MaterialTextView
+            android:id="@+id/mtv_title"
+            style="@style/Text.Title"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="@dimen/_12sdp"
+            android:layout_marginEnd="@dimen/_8sdp"
+            android:ellipsize="end"
+            android:maxLines="1"
+            android:textSize="@dimen/_12ssp"
+            app:layout_constraintBottom_toTopOf="@id/mtv_subtitle"
+            app:layout_constraintEnd_toStartOf="@id/sura_para_arabic_text"
+            app:layout_constraintStart_toEndOf="@id/mtv_count"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintVertical_chainStyle="packed"
+            tools:text="Al-Fatiha" />
+
+        <com.google.android.material.textview.MaterialTextView
+            android:id="@+id/mtv_subtitle"
+            style="@style/Text.Caption"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/_3sdp"
+            android:ellipsize="end"
+            android:maxLines="1"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="@id/mtv_title"
+            app:layout_constraintStart_toStartOf="@id/mtv_title"
+            app:layout_constraintTop_toBottomOf="@id/mtv_title"
+            tools:text="Meccan · 7 Ayat" />
+
+        <com.google.android.material.textview.MaterialTextView
+            android:id="@+id/sura_para_arabic_text"
+            style="@style/Text.Arabic"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:maxWidth="@dimen/_110sdp"
+            android:maxLines="1"
+            android:textSize="@dimen/_15ssp"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toStartOf="@id/btn_favorite"
+            app:layout_constraintTop_toTopOf="parent"
+            tools:text="الفاتحة" />
+
+        <ImageView
+            android:id="@+id/btn_favorite"
+            android:layout_width="@dimen/_34sdp"
+            android:layout_height="@dimen/_34sdp"
+            android:background="?attr/selectableItemBackgroundBorderless"
+            android:contentDescription="@string/tab_favorite"
+            android:padding="@dimen/_9sdp"
+            android:src="@drawable/ic_star"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            app:tint="@color/accent" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</FrameLayout>

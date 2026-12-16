@@ -1,0 +1,54 @@
+package com.uthmani.quran.holyquran.common.fcm.notification
+
+import com.uthmani.quran.holyquran.common.fcm.enums.NotificationType
+import com.uthmani.quran.holyquran.common.fcm.models.NotificationPayload
+
+object NotificationPayloadMapper {
+
+    fun from(data: Map<String, String>): NotificationPayload? {
+
+        val type = data["type"]?.let {
+            runCatching { NotificationType.valueOf(it) }.getOrNull()
+        }
+
+        val title = data["title"] ?: return null
+        val body = data["body"] ?: return null
+        val icon = data["icon"]
+        val feature = data["feature"]
+
+        return when (type) {
+            NotificationType.GENERAL ->
+                NotificationPayload.General(
+                    title = title,
+                    body = body,
+                    icon = icon,
+                    feature = feature
+                )
+
+            NotificationType.EXTERNAL_LINK ->
+                NotificationPayload.ExternalLink(
+                    title = title,
+                    body = body,
+                    icon = icon,
+                    feature = feature,
+                    url = data["url"] ?: return null
+                )
+
+            NotificationType.REENGAGEMENT ->
+                NotificationPayload.Reengagement(
+                    title = title,
+                    body = body,
+                    icon = icon,
+                    feature = feature,
+                    days = data["days"] ?: return null
+                )
+
+            else -> NotificationPayload.General(
+                title = title,
+                body = body,
+                icon = icon,
+                feature = feature
+            )
+        }
+    }
+}

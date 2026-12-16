@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Sizes and counts that change with the orientation. The landscape values are in values-land. -->
+<resources>
+    <!-- Columns of the Surah, Juz, Favorites, Bookmarks and language lists -->
+    <integer name="list_columns">1</integer>
+    <!-- Mushaf style tiles per row in the style sheet -->
+    <integer name="mushaf_style_columns">2</integer>
+
+    <!-- Side gap of a list card, so that cards in two columns do not touch -->
+    <dimen name="list_item_gap_h">0dp</dimen>
+    <dimen name="list_padding_h">@dimen/_14sdp</dimen>
+    <dimen name="language_item_margin_h">@dimen/_15sdp</dimen>
+
+    <dimen name="keypad_key_height">@dimen/_46sdp</dimen>
+    <dimen name="mushaf_preview_height">@dimen/_120sdp</dimen>
+
+    <dimen name="toolbar_padding_top">@dimen/_10sdp</dimen>
+    <dimen name="reader_bar_padding_bottom">@dimen/_8sdp</dimen>
+    <dimen name="style_container_padding_h">@dimen/_30sdp</dimen>
+</resources>

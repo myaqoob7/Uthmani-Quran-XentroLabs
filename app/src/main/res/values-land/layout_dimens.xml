@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Landscape: screens are wide and short, so lists use two columns and bars are slimmer. -->
+<resources>
+    <integer name="list_columns">2</integer>
+    <integer name="mushaf_style_columns">4</integer>
+
+    <dimen name="list_item_gap_h">@dimen/_3sdp</dimen>
+    <dimen name="list_padding_h">@dimen/_11sdp</dimen>
+    <dimen name="language_item_margin_h">@dimen/_6sdp</dimen>
+
+    <dimen name="keypad_key_height">@dimen/_36sdp</dimen>
+    <dimen name="mushaf_preview_height">@dimen/_96sdp</dimen>
+
+    <dimen name="toolbar_padding_top">@dimen/_6sdp</dimen>
+    <dimen name="reader_bar_padding_bottom">@dimen/_4sdp</dimen>
+    <dimen name="style_container_padding_h">@dimen/_14sdp</dimen>
+</resources>

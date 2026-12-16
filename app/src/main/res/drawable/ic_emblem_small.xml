@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Rub el Hizb star outline, used as the number badge of Surah and Juz rows -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="40dp"
+    android:height="40dp"
+    android:viewportWidth="40"
+    android:viewportHeight="40">
+    <path
+        android:fillColor="@color/accentContainer"
+        android:strokeWidth="1.4"
+        android:strokeColor="@color/accent"
+        android:strokeLineJoin="round"
+        android:pathData="M20,3.5L24.9,8.1L31.7,8.3L31.9,15.1L36.5,20L31.9,24.9L31.7,31.7L24.9,31.9L20,36.5L15.1,31.9L8.3,31.7L8.1,24.9L3.5,20L8.1,15.1L8.3,8.3L15.1,8.1z" />
+</vector>

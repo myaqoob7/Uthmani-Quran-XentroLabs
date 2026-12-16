@@ -1,0 +1,332 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Home: greeting header with the continue reading card, quick access and the browse cards -->
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+<androidx.core.widget.NestedScrollView
+    android:id="@+id/scroll_view"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/background"
+    android:fillViewport="true"
+    android:overScrollMode="never">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:paddingBottom="@dimen/_18sdp">
+
+        <!-- Compact emerald header: app name, full date below it, premium and settings -->
+        <FrameLayout
+            android:id="@+id/fl_header"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@drawable/bg_hero_header">
+
+            <com.uthmani.quran.holyquran.utils.views.IslamicPatternView
+                android:layout_width="match_parent"
+                android:layout_height="match_parent" />
+
+            <LinearLayout
+                android:id="@+id/cl_header_content"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center_vertical"
+                android:orientation="horizontal"
+                android:paddingHorizontal="@dimen/_16sdp"
+                android:paddingTop="@dimen/_10sdp"
+                android:paddingBottom="@dimen/_40sdp">
+
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:orientation="vertical">
+
+                    <com.google.android.material.textview.MaterialTextView
+                        style="@style/Text.Title"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="@string/app_name"
+                        android:textColor="@color/onHero"
+                        android:textSize="@dimen/_17ssp" />
+
+                    <com.google.android.material.textview.MaterialTextView
+                        android:id="@+id/mtv_date"
+                        style="@style/Text.Caption"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="@dimen/_1sdp"
+                        android:textColor="@color/onHeroSecondary"
+                        tools:text="Tue, 15 Dec 2026 · Rajab 06, 1448" />
+                </LinearLayout>
+
+                <com.google.android.material.textview.MaterialTextView
+                    android:id="@+id/btn_premium"
+                    style="@style/Text.Label"
+                    android:layout_width="wrap_content"
+                    android:layout_height="@dimen/_32sdp"
+                    android:layout_marginStart="@dimen/_8sdp"
+                    android:background="@drawable/bg_premium_pill"
+                    android:drawablePadding="@dimen/_4sdp"
+                    android:gravity="center"
+                    android:paddingHorizontal="@dimen/_10sdp"
+                    android:paddingBottom="@dimen/_3sdp"
+                    android:text="@string/premium"
+                    android:textColor="@color/heroEnd"
+                    android:textSize="@dimen/_10ssp"
+                    app:drawableStartCompat="@drawable/ic_crown_small" />
+
+                <ImageView
+                    android:id="@+id/btn_settings"
+                    style="@style/Button.Icon.Hero"
+                    android:layout_width="@dimen/_32sdp"
+                    android:layout_height="@dimen/_32sdp"
+                    android:layout_marginStart="@dimen/_8sdp"
+                    android:contentDescription="@string/settings"
+                    android:padding="@dimen/_8sdp"
+                    android:src="@drawable/ic_settings" />
+            </LinearLayout>
+        </FrameLayout>
+
+        <!-- Continue reading: a raised card overlapping the header -->
+        <LinearLayout
+            android:id="@+id/cl_resume"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginHorizontal="@dimen/_14sdp"
+            android:layout_marginTop="-30dp"
+            android:background="@drawable/bg_card"
+            android:gravity="center_vertical"
+            android:orientation="horizontal"
+            android:paddingStart="@dimen/_12sdp"
+            android:paddingTop="@dimen/_12sdp"
+            android:paddingEnd="@dimen/_12sdp"
+            android:paddingBottom="@dimen/_16sdp">
+
+            <ImageView
+                android:layout_width="@dimen/_48sdp"
+                android:layout_height="@dimen/_52sdp"
+                android:background="@drawable/bg_tile_emerald_3d"
+                android:importantForAccessibility="no"
+                android:paddingHorizontal="@dimen/_11sdp"
+                android:paddingTop="@dimen/_11sdp"
+                android:paddingBottom="@dimen/_15sdp"
+                android:src="@drawable/ic_book_open"
+                app:tint="@color/heroGold" />
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="@dimen/_12sdp"
+                android:layout_weight="1"
+                android:orientation="vertical">
+
+                <com.google.android.material.textview.MaterialTextView
+                    android:id="@+id/mtv_resume_label"
+                    style="@style/Text.Overline"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:textColor="@color/accentText"
+                    tools:text="Last read" />
+
+                <com.google.android.material.textview.MaterialTextView
+                    android:id="@+id/mtv_title"
+                    style="@style/Text.Title"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/_1sdp"
+                    android:ellipsize="end"
+                    android:maxLines="1"
+                    android:textSize="@dimen/_14ssp"
+                    tools:text="Al-Baqarah" />
+
+                <com.google.android.material.textview.MaterialTextView
+                    android:id="@+id/mtv_subtitle"
+                    style="@style/Text.Caption"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    tools:text="Juz 1 · Page 2" />
+            </LinearLayout>
+
+            <com.google.android.material.textview.MaterialTextView
+                android:id="@+id/mtv_arabic"
+                style="@style/Text.Arabic"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="@dimen/_6sdp"
+                android:maxLines="1"
+                android:textSize="@dimen/_15ssp"
+                tools:text="البقرة" />
+
+            <ImageView
+                android:id="@+id/btn_resume"
+                android:layout_width="@dimen/_42sdp"
+                android:layout_height="@dimen/_46sdp"
+                android:layout_marginStart="@dimen/_10sdp"
+                android:background="@drawable/bg_play_3d"
+                android:contentDescription="@string/continue_reading"
+                android:paddingStart="@dimen/_13sdp"
+                android:paddingTop="@dimen/_11sdp"
+                android:paddingEnd="@dimen/_11sdp"
+                android:paddingBottom="@dimen/_15sdp"
+                android:src="@drawable/ic_play_arrow"
+                app:tint="@color/heroEnd" />
+        </LinearLayout>
+
+        <!-- Quick access to the famous Surahs -->
+        <com.google.android.material.textview.MaterialTextView
+            style="@style/Text.Section"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="@dimen/_16sdp"
+            android:layout_marginTop="@dimen/_20sdp"
+            android:text="@string/quick_access" />
+
+        <HorizontalScrollView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/_10sdp"
+            android:clipToPadding="false"
+            android:overScrollMode="never"
+            android:paddingHorizontal="@dimen/_16sdp"
+            android:scrollbars="none">
+
+            <LinearLayout
+                android:id="@+id/ll_quick"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal" />
+        </HorizontalScrollView>
+
+        <com.google.android.material.textview.MaterialTextView
+            style="@style/Text.Section"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="@dimen/_16sdp"
+            android:layout_marginTop="@dimen/_20sdp"
+            android:text="@string/browse_quran" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/_10sdp"
+            android:baselineAligned="false"
+            android:orientation="horizontal"
+            android:paddingHorizontal="@dimen/_16sdp">
+
+            <include
+                android:id="@+id/card_surah"
+                layout="@layout/item_home_browse_card"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginEnd="@dimen/_5sdp"
+                android:layout_weight="1" />
+
+            <include
+                android:id="@+id/card_juz"
+                layout="@layout/item_home_browse_card"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="@dimen/_5sdp"
+                android:layout_weight="1" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/_10sdp"
+            android:baselineAligned="false"
+            android:orientation="horizontal"
+            android:paddingHorizontal="@dimen/_16sdp">
+
+            <include
+                android:id="@+id/card_favorite"
+                layout="@layout/item_home_browse_card"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginEnd="@dimen/_5sdp"
+                android:layout_weight="1" />
+
+            <include
+                android:id="@+id/card_bookmark"
+                layout="@layout/item_home_browse_card"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="@dimen/_5sdp"
+                android:layout_weight="1" />
+        </LinearLayout>
+
+        <!-- Go to page: a wide card -->
+        <LinearLayout
+            android:id="@+id/card_go_to_page"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginHorizontal="@dimen/_16sdp"
+            android:layout_marginTop="@dimen/_10sdp"
+            android:background="@drawable/bg_card"
+            android:gravity="center_vertical"
+            android:orientation="horizontal"
+            android:padding="@dimen/_14sdp">
+
+            <ImageView
+                android:layout_width="@dimen/_38sdp"
+                android:layout_height="@dimen/_38sdp"
+                android:background="@drawable/bg_icon_tile"
+        android:backgroundTintMode="multiply"
+                android:backgroundTint="@color/tintIndigo"
+                android:importantForAccessibility="no"
+                android:padding="@dimen/_9sdp"
+                android:src="@drawable/ic_hash"
+                app:tint="@color/iconIndigo" />
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="@dimen/_12sdp"
+                android:layout_weight="1"
+                android:orientation="vertical">
+
+                <com.google.android.material.textview.MaterialTextView
+                    style="@style/Text.Title"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/go_to_page"
+                    android:textSize="@dimen/_12ssp" />
+
+                <com.google.android.material.textview.MaterialTextView
+                    android:id="@+id/mtv_go_to_page_desc"
+                    style="@style/Text.Caption"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/_3sdp"
+                    tools:text="Jump to any of the 521 pages" />
+            </LinearLayout>
+
+            <ImageView
+                android:layout_width="@dimen/_30sdp"
+                android:layout_height="@dimen/_30sdp"
+                android:background="@drawable/bg_icon_button"
+                android:importantForAccessibility="no"
+                android:padding="@dimen/_8sdp"
+                android:src="@drawable/ic_chevron_right"
+                app:tint="@color/onSurface" />
+        </LinearLayout>
+
+
+    </LinearLayout>
+</androidx.core.widget.NestedScrollView>
+
+    <!-- Backdrop behind the status bar, fades in once the header scrolls away -->
+    <View
+        android:id="@+id/status_bar_bg"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:alpha="0"
+        android:background="@color/heroEnd" />
+
+</FrameLayout>

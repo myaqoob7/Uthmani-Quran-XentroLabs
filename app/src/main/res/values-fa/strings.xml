@@ -1,0 +1,160 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Common -->
+    <string name="continue_text">ادامه</string>
+    <string name="cancel">لغو</string>
+    <string name="delete">حذف</string>
+    <string name="retry">تلاش دوباره</string>
+    <string name="done">تمام</string>
+    <string name="close">بستن</string>
+    <string name="open_text">باز کردن</string>
+    <string name="download">دانلود</string>
+    <string name="downloading">در حال دانلود…</string>
+    <string name="downloaded">دانلود شد</string>
+    <string name="selected">انتخاب شده</string>
+    <string name="use_this">استفاده</string>
+    <string name="enter">برو</string>
+    <string name="loading">در حال بارگیری…</string>
+    <string name="percentage">\u200E%1$d%%\u200E</string>
+
+    <!-- Startup -->
+    <string name="select_language">زبان خود را انتخاب کنید</string>
+    <string name="select_language_desc">هر زمان می‌توانید آن را از تنظیمات تغییر دهید</string>
+
+    <!-- Home -->
+    <string name="nav_quran">قرآن</string>
+    <string name="nav_settings">تنظیمات</string>
+    <string name="assalamu_alaikum">سلام علیکم</string>
+    <string name="continue_reading">ادامهٔ خواندن</string>
+    <string name="start_reading">شروع خواندن</string>
+    <string name="juz_page">جزء \u200E%1$d\u200E · صفحه \u200E%2$d\u200E</string>
+    <string name="mushaf_style">سبک مصحف</string>
+    <string name="mushaf_style_desc">سبک دلخواه خود را انتخاب کنید</string>
+    <string name="change">تغییر</string>
+    <string name="tab_surah">سوره‌ها</string>
+    <string name="tab_juz">جزءها</string>
+    <string name="tab_favorite">نشان‌شده‌ها</string>
+    <string name="browse_quran">مرور قرآن</string>
+    <string name="last_read">آخرین مطالعه</string>
+    <string name="resume">ادامه</string>
+    <string name="go_to_page_desc">رفتن با شماره</string>
+    <string name="search">جستجو</string>
+    <string name="search_hint">جستجو با نام یا شماره</string>
+    <string name="no_results">نتیجه‌ای یافت نشد</string>
+    <string name="mushaf_not_downloaded_title">‎%1$s‎ دانلود نشده است</string>
+    <string name="mushaf_not_downloaded_desc">برای خواندن با این سبک ابتدا ‎%1$s‎ را دانلود کنید، یا همچنان از ‎%2$s‎ که روی دستگاه شماست استفاده کنید.</string>
+    <string name="use_default">استفاده از پیش‌فرض</string>
+    <string name="surah_count">۱۱۴ سوره</string>
+    <string name="juz_count">۳۰ جزء</string>
+    <string name="favorites_desc">سوره‌ها و جزءهای ذخیره</string>
+    <string name="surah_subtitle">\u200E%1$s\u200E · \u200E%2$d\u200E آیه</string>
+    <string name="page_no">صفحه \u200E%1$d\u200E</string>
+    <string name="no_favorites">هنوز موردی نشان نشده است</string>
+    <string name="no_favorites_desc">روی ستارهٔ هر سوره یا جزء بزنید تا اینجا نگه داشته شود.</string>
+    <string name="header_surah">سوره</string>
+    <string name="header_juz">جزء</string>
+    <string name="juz_number">جزء \u200E%1$d\u200E</string>
+    <string name="default_surah">سوره</string>
+
+    <!-- Mushaf formats -->
+    <string name="black_white">سیاه و سفید</string>
+    <string name="colored_quran">رنگی</string>
+    <string name="tajweed_quran">تجوید</string>
+    <string name="black_white_desc">مصحف کلاسیک ۱۶ سطری · دانلود سبک</string>
+    <string name="colored_quran_desc">صفحات رنگی با برجسته‌سازی ملایم</string>
+    <string name="tajweed_quran_desc">قواعد تجوید با رنگ‌بندی</string>
+    <string name="choose_mushaf">انتخاب مصحف</string>
+    <string name="choose_mushaf_desc">نسخهٔ سیاه و سفید به‌طور پیش‌فرض دانلود می‌شود. نسخهٔ رنگی یا تجوید را هر زمان دانلود کنید.</string>
+    <string name="remove_quran_title">\u200E%1$s\u200E حذف شود؟</string>
+    <string name="remove_quran_desc">صفحات دانلودشده از این دستگاه حذف می‌شوند. هر زمان می‌توانید دوباره آن‌ها را دانلود کنید.</string>
+
+    <!-- Download -->
+    <string name="preparing_quran">در حال آماده‌سازی قرآن شما</string>
+    <string name="preparing_quran_desc">در حال دانلود صفحات \u200E%1$s\u200E. این کار فقط یک بار انجام می‌شود.</string>
+    <string name="download_failed">دانلود ناموفق بود</string>
+    <string name="download_failed_desc">لطفاً اتصال اینترنت خود را بررسی کنید و دوباره تلاش کنید.</string>
+    <string name="no_internet">اتصال اینترنت برقرار نیست</string>
+    <string name="default_download_banner">در حال دانلود قرآن سیاه و سفید…</string>
+
+    <!-- Reader -->
+    <string name="horizontal">افقی</string>
+    <string name="vertical">عمودی</string>
+    <string name="eye_shield">محافظ چشم</string>
+    <string name="night">شب</string>
+    <string name="day">روز</string>
+    <string name="settings">تنظیمات</string>
+    <string name="go_to_page">رفتن به صفحه</string>
+    <string name="page_x">صفحه \u200E%1$d\u200E</string>
+    <string name="reading_settings">تنظیمات خواندن</string>
+    <string name="quick_toolbar">نوار ابزار سریع</string>
+    <string name="quick_toolbar_desc">نمایش کنترل‌ها هنگام باز شدن صفحه</string>
+    <string name="page_vibration">لرزش صفحه</string>
+    <string name="page_vibration_desc">لرزش ملایم هنگام ورق زدن صفحه</string>
+    <string name="page_sound">صدای صفحه</string>
+    <string name="page_sound_desc">پخش صدای کاغذ هنگام ورق زدن صفحه</string>
+    <string name="keep_screen_on">روشن ماندن صفحه‌نمایش</string>
+    <string name="keep_screen_on_desc">جلوگیری از خاموش شدن صفحه‌نمایش هنگام خواندن</string>
+    <string name="page_range">صفحه \u200E%1$d\u200E – \u200E%2$d\u200E</string>
+
+    <!-- Settings -->
+    <string name="general">عمومی</string>
+    <string name="language">زبان</string>
+    <string name="theme">پوسته</string>
+    <string name="theme_system">پیش‌فرض سیستم</string>
+    <string name="theme_light">روشن</string>
+    <string name="theme_dark">تیره</string>
+    <string name="reading">خواندن</string>
+    <string name="support_us">پشتیبانی</string>
+    <string name="feedback">بازخورد</string>
+    <string name="feedback_desc">به ما بگویید چگونه بهتر شویم</string>
+    <string name="rate_us">امتیاز دهید</string>
+    <string name="rate_us_desc">امتیاز شما به دیگران کمک می‌کند برنامه را پیدا کنند</string>
+    <string name="share_app">اشتراک‌گذاری برنامه</string>
+    <string name="share_app_desc">خانواده و دوستان خود را در این ثواب شریک کنید</string>
+    <string name="privacy_policy">سیاست حفظ حریم خصوصی</string>
+    <string name="about">درباره</string>
+    <string name="version">نسخهٔ \u200E%1$s\u200E</string>
+    <string name="feedback_subject">بازخورد: \u200E%1$s\u200E</string>
+    <string name="no_app_found">برنامه‌ای برای انجام این کار پیدا نشد</string>
+    <string name="exit_title">از برنامه خارج می‌شوید؟</string>
+    <string name="exit_desc">خداوند تلاوت شما را قبول کند.</string>
+    <string name="exit">خروج</string>
+    <string name="search_language"><![CDATA[جستجوی زبان]]></string>
+    <string name="nothing_found"><![CDATA[چیزی پیدا نشد]]></string>
+    <string name="apply"><![CDATA[اعمال]]></string>
+    <string name="next">بعدی</string>
+    <string name="uthmani_script">Uthmani</string>
+    <string name="uthmani_script_desc">Uthmani script used across the Arab world</string>
+
+    <!-- Download states -->
+    <string name="downloading_quran">در حال دانلود قرآن</string>
+    <string name="download_connecting">در حال اتصال به Google Play…</string>
+    <string name="download_finishing">در حال آماده‌سازی صفحات…</string>
+    <string name="download_tip_internet">لطفاً تا پایان دانلود اینترنت را روشن نگه دارید</string>
+    <string name="download_tip_background">می‌توانید برگردید، دانلود ادامه می‌یابد</string>
+    <string name="download_tip_offline">پس از آن هر زمان بدون اینترنت بخوانید</string>
+    <string name="download_slow">دانلود بیش از حد معمول طول کشیده است. اتصال اینترنت را بررسی کنید، سپس دوباره تلاش کنید یا برنامه را دوباره راه‌اندازی کنید.</string>
+    <string name="issue_offline_desc">صفحات قرآن هنوز دانلود نشده‌اند. لطفاً وای‌فای یا داده موبایل را روشن کنید. دانلود به‌طور خودکار آغاز می‌شود.</string>
+    <string name="issue_storage_title">فضای ذخیره‌سازی کافی نیست</string>
+    <string name="issue_storage_desc">برای دانلود قرآن حداقل %1$d مگابایت فضا در دستگاه خود آزاد کنید، سپس دوباره تلاش کنید.</string>
+    <string name="issue_wifi_title">در انتظار وای‌فای</string>
+    <string name="issue_wifi_desc">دانلود متوقف شده است. به وای‌فای وصل شوید یا با داده موبایل ادامه دهید.</string>
+    <string name="issue_play_title">‏Google Play پاسخ نمی‌دهد</string>
+    <string name="issue_play_desc">صفحات قرآن از طریق Google Play دانلود می‌شوند. مطمئن شوید برنامه از Google Play نصب شده است، سپس دوباره تلاش کنید یا برنامه را دوباره راه‌اندازی کنید.</string>
+    <string name="issue_failed_title">قرآن دانلود نشد</string>
+    <string name="issue_failed_desc">دانلود قطع شد. اتصال اینترنت را بررسی کنید و دوباره تلاش کنید. اگر باز هم نشد، برنامه را دوباره راه‌اندازی کنید.</string>
+    <string name="how_to_fix">راه حل</string>
+    <string name="step_internet">وای‌فای یا داده موبایل را روشن کنید</string>
+    <string name="step_storage">مطمئن شوید دستگاه فضای خالی دارد</string>
+    <string name="step_restart">دوباره تلاش کنید یا برنامه را دوباره راه‌اندازی کنید</string>
+    <string name="internet_settings">باز کردن تنظیمات اینترنت</string>
+    <string name="free_up_space">آزاد کردن فضا</string>
+    <string name="open_google_play">باز کردن Google Play</string>
+    <string name="use_mobile_data">استفاده از داده موبایل</string>
+    <string name="restart_app">راه‌اندازی دوباره برنامه</string>
+    <string name="banner_not_downloaded">قرآن هنوز دانلود نشده است</string>
+    <string name="banner_turn_on_internet">برای دانلود اینترنت را روشن کنید</string>
+    <string name="download_still_failing">هنوز دانلود نشده است. کمی صبر کنید و دوباره تلاش کنید، یا برنامه را دوباره راه‌اندازی کنید.</string>
+    <string name="issue_error_code">کد خطا: %1$d</string>
+</resources>

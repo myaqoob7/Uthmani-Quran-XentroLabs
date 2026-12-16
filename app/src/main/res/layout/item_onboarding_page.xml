@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:paddingHorizontal="@dimen/_20sdp">
+
+    <FrameLayout
+        android:id="@+id/onboard_image_card"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:layout_marginTop="@dimen/_8sdp"
+        android:background="@drawable/bg_onboard_art"
+        app:layout_constraintBottom_toTopOf="@id/onboard_title"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <com.uthmani.quran.holyquran.utils.views.IslamicPatternView
+            android:layout_width="match_parent"
+            android:layout_height="match_parent" />
+
+        <View
+            android:layout_width="@dimen/_230sdp"
+            android:layout_height="@dimen/_230sdp"
+            android:layout_gravity="center"
+            android:background="@drawable/bg_hero_glow" />
+    </FrameLayout>
+
+    <!-- A phone showing a real screen of the app, rising from the bottom of the card. -->
+    <com.google.android.material.card.MaterialCardView
+        android:id="@+id/onboard_phone"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:layout_marginTop="@dimen/_18sdp"
+        app:cardBackgroundColor="@color/onboardPhoneBezel"
+        app:cardElevation="0dp"
+        app:layout_constraintBottom_toBottomOf="@id/onboard_image_card"
+        app:layout_constraintEnd_toEndOf="@id/onboard_image_card"
+        app:layout_constraintStart_toStartOf="@id/onboard_image_card"
+        app:layout_constraintTop_toTopOf="@id/onboard_image_card"
+        app:layout_constraintWidth_max="@dimen/_200sdp"
+        app:layout_constraintWidth_percent="0.62"
+        app:shapeAppearanceOverlay="@style/ShapeAppearance.Onboard.Phone"
+        app:strokeColor="#59E3C377"
+        app:strokeWidth="1dp">
+
+        <com.uthmani.quran.holyquran.utils.views.TopCropImageView
+            android:id="@+id/onboard_screen"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:layout_marginHorizontal="@dimen/_5sdp"
+            android:layout_marginTop="@dimen/_5sdp"
+            android:background="@color/onboardScreenBg"
+            android:importantForAccessibility="no"
+            app:shapeAppearanceOverlay="@style/ShapeAppearance.Onboard.Screen"
+            tools:src="@drawable/onboard_screen_read" />
+    </com.google.android.material.card.MaterialCardView>
+
+    <!-- Fades the bottom of the phone into the card so it reads as rising out of it. -->
+    <View
+        android:id="@+id/onboard_phone_fade"
+        android:layout_width="0dp"
+        android:layout_height="@dimen/_80sdp"
+        android:layout_marginHorizontal="-2dp"
+        android:background="@drawable/bg_onboard_phone_fade"
+        android:elevation="1dp"
+        app:layout_constraintBottom_toBottomOf="@id/onboard_image_card"
+        app:layout_constraintEnd_toEndOf="@id/onboard_phone"
+        app:layout_constraintStart_toStartOf="@id/onboard_phone" />
+
+    <com.google.android.material.textview.MaterialTextView
+        android:id="@+id/onboard_chip"
+        style="@style/Text.Label"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="@dimen/_14sdp"
+        android:background="@drawable/bg_chip_onboard"
+        android:elevation="@dimen/_8sdp"
+        android:paddingHorizontal="@dimen/_14sdp"
+        android:paddingVertical="@dimen/_6sdp"
+        android:textColor="@color/heroGold"
+        android:textSize="@dimen/_10ssp"
+        app:layout_constraintBottom_toBottomOf="@id/onboard_image_card"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        tools:text="Uthmani Mushaf" />
+
+    <com.google.android.material.textview.MaterialTextView
+        android:id="@+id/onboard_title"
+        style="@style/Text.Headline"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/_22sdp"
+        android:gravity="center"
+        app:layout_constraintBottom_toTopOf="@id/onboard_message"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/onboard_image_card"
+        tools:text="The Uthmani Mushaf" />
+
+    <com.google.android.material.textview.MaterialTextView
+        android:id="@+id/onboard_message"
+        style="@style/Text.Body"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/_8sdp"
+        android:layout_marginBottom="@dimen/_6sdp"
+        android:gravity="center"
+        android:lineSpacingExtra="@dimen/_3sdp"
+        android:minLines="3"
+        android:textColor="@color/textSecondary"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/onboard_title"
+        tools:text="The classic Uthmani script with 15 lines on every page." />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,209 @@
+<resources>
+    <string name="app_name" translatable="false">Al-Quran</string>
+    <string name="app_tagline">The Holy Quran in the Uthmani Mushaf</string>
+    <string name="bismillah" translatable="false">بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّحِيْمِ</string>
+
+    <!-- Common -->
+    <string name="continue_text">Continue</string>
+    <string name="next">Next</string>
+    <string name="apply">Apply</string>
+    <string name="search_language">Search language</string>
+    <string name="nothing_found">Nothing found</string>
+    <string name="cancel">Cancel</string>
+    <string name="delete">Delete</string>
+    <string name="retry">Retry</string>
+    <string name="done">Done</string>
+    <string name="close">Close</string>
+    <string name="open_text">Open</string>
+    <string name="download">Download</string>
+    <string name="downloading">Downloading…</string>
+    <string name="downloaded">Downloaded</string>
+    <string name="selected">Selected</string>
+    <string name="use_this">Use this</string>
+    <string name="enter">Enter</string>
+    <string name="loading">Loading…</string>
+    <string name="percentage">%1$d%%</string>
+
+    <!-- Startup -->
+    <string name="select_language">Choose your language</string>
+    <string name="select_language_desc">You can change it any time from Settings</string>
+
+    <!-- Home -->
+    <string name="nav_quran">Quran</string>
+    <string name="nav_settings">Settings</string>
+    <string name="assalamu_alaikum">Assalamu Alaikum</string>
+    <string name="continue_reading">Continue reading</string>
+    <string name="start_reading">Start reading</string>
+    <string name="juz_page">Juz %1$d · Page %2$d</string>
+    <string name="mushaf_style">Mushaf style</string>
+    <string name="mushaf_style_desc">Choose your preferred style</string>
+    <string name="change">Change</string>
+    <string name="tab_surah">Surah</string>
+    <string name="tab_juz">Juz</string>
+    <string name="tab_favorite">Favorites</string>
+    <string name="browse_quran">Browse the Quran</string>
+    <string name="last_read">Last read</string>
+    <string name="resume">Resume</string>
+    <string name="go_to_page_desc">Jump by number</string>
+    <string name="search">Search</string>
+    <string name="search_hint">Search by name or number</string>
+    <string name="no_results">No results found</string>
+    <string name="mushaf_not_downloaded_title">%1$s is not downloaded</string>
+    <string name="mushaf_not_downloaded_desc">Download %1$s first to read in this style, or keep using %2$s which is already on your device.</string>
+    <string name="use_default">Use default</string>
+    <string name="wm_surah" translatable="false">سورة</string>
+    <string name="wm_juz" translatable="false">جزء</string>
+    <string name="wm_page" translatable="false">صفحة</string>
+    <string name="wm_favorite" translatable="false">مفضلة</string>
+    <string name="surah_count">114 Surahs</string>
+    <string name="juz_count">30 Juz</string>
+    <string name="favorites_desc">Saved Surahs &amp; Juz</string>
+    <string name="surah_subtitle">%1$s · %2$d Ayat</string>
+    <string name="page_no">Page %1$d</string>
+    <string name="no_favorites">No favorites yet</string>
+    <string name="no_favorites_desc">Tap the star on any Surah or Juz to keep it here.</string>
+    <string name="header_surah">Surah</string>
+    <string name="header_juz">Juz</string>
+    <string name="juz_number">Juz %1$d</string>
+    <string name="default_surah">Surah</string>
+
+    <!-- Mushaf formats -->
+    <string name="black_white">Black &amp; White</string>
+    <string name="colored_quran">Color</string>
+    <string name="tajweed_quran">Tajweed</string>
+    <string name="uthmani_script">Uthmani</string>
+    <string name="black_white_desc">Classic 15 line Mushaf · light download</string>
+    <string name="colored_quran_desc">Colorful pages with soft highlights</string>
+    <string name="tajweed_quran_desc">Color coded Tajweed rules</string>
+    <string name="uthmani_script_desc">Uthmani script used across the Arab world</string>
+    <string name="size_66" translatable="false">66 MB</string>
+    <string name="size_102" translatable="false">102 MB</string>
+    <string name="size_117" translatable="false">117 MB</string>
+    <string name="choose_mushaf">Choose Mushaf</string>
+    <string name="choose_mushaf_desc">Black &amp; White is downloaded by default. Download Color, Tajweed or Uthmani any time.</string>
+    <string name="remove_quran_title">Remove %1$s?</string>
+    <string name="remove_quran_desc">The downloaded pages will be deleted from this device. You can download them again any time.</string>
+
+    <!-- Download -->
+    <string name="preparing_quran">Preparing your Quran</string>
+    <string name="preparing_quran_desc">Downloading %1$s pages. This happens only once.</string>
+    <string name="download_failed">Download failed</string>
+    <string name="download_failed_desc">Please check your internet connection and try again.</string>
+    <string name="no_internet">No internet connection</string>
+    <string name="default_download_banner">Downloading Black &amp; White Quran…</string>
+
+    <!-- Reader -->
+    <string name="horizontal">Horizontal</string>
+    <string name="vertical">Vertical</string>
+    <string name="vertical_desc">Turn pages from top to bottom</string>
+    <string name="eye_shield">Eye shield</string>
+    <string name="eye_shield_desc">Warm overlay that is easier on the eyes</string>
+    <string name="night">Night</string>
+    <string name="day">Day</string>
+    <string name="settings">Settings</string>
+    <string name="go_to_page">Go to page</string>
+    <string name="page_x">Page %1$d</string>
+    <string name="reading_settings">Reading settings</string>
+    <string name="quick_toolbar">Quick toolbar</string>
+    <string name="quick_toolbar_desc">Show controls when a page opens</string>
+    <string name="page_vibration">Page vibration</string>
+    <string name="page_vibration_desc">Vibrate softly when turning a page</string>
+    <string name="page_sound">Page sound</string>
+    <string name="page_sound_desc">Play a paper sound when turning a page</string>
+    <string name="keep_screen_on">Keep screen on</string>
+    <string name="keep_screen_on_desc">Prevent the screen from sleeping while reading</string>
+    <string name="page_range">Page %1$d – %2$d</string>
+
+    <!-- Settings -->
+    <string name="general">General</string>
+    <string name="language">Language</string>
+    <string name="theme">Theme</string>
+    <string name="theme_system">System default</string>
+    <string name="theme_light">Light</string>
+    <string name="theme_dark">Dark</string>
+    <string name="reading">Reading</string>
+    <string name="support_us">Support</string>
+    <string name="feedback">Feedback</string>
+    <string name="feedback_desc">Tell us how we can improve</string>
+    <string name="rate_us">Rate us</string>
+    <string name="rate_us_desc">Your rating helps others find the app</string>
+    <string name="share_app">Share app</string>
+    <string name="share_app_desc">Share the reward with family and friends</string>
+    <string name="privacy_policy">Privacy policy</string>
+    <string name="about">About</string>
+    <string name="version">Version %1$s</string>
+    <string name="share_message">Read the Holy Quran in the Uthmani Mushaf: %1$s</string>
+    <string name="feedback_subject">Feedback: %1$s</string>
+    <string name="no_app_found">No app found to complete this action</string>
+    <string name="exit_title">Leave the app?</string>
+    <string name="exit_desc">May Allah accept your recitation.</string>
+    <string name="exit">Exit</string>
+
+    <!-- Home options and bookmarks -->
+    <string name="surah_index">Surah Index</string>
+    <string name="juz_index">Juz Index</string>
+    <string name="tab_bookmarks">Bookmarks</string>
+    <string name="bookmarks_desc">Saved pages</string>
+    <string name="bookmark_page">Bookmark this page</string>
+    <string name="bookmark_added">Page %1$d bookmarked</string>
+    <string name="bookmark_removed">Bookmark removed</string>
+    <string name="remove_bookmark">Remove bookmark</string>
+    <string name="no_bookmarks">No bookmarks yet</string>
+    <string name="no_bookmarks_desc">Tap the bookmark icon while reading to save a page here.</string>
+
+    <!-- Download states -->
+    <string name="downloading_quran">Downloading your Quran</string>
+    <string name="download_connecting">Connecting to Google Play…</string>
+    <string name="download_finishing">Preparing the pages…</string>
+    <string name="download_size" translatable="false">%1$s / %2$s</string>
+    <string name="download_tip_internet">Please keep your internet on until the download is complete</string>
+    <string name="download_tip_background">You can go back, the download continues</string>
+    <string name="download_tip_offline">After this, read anytime without internet</string>
+    <string name="download_slow">The download is taking longer than usual. Please check your internet connection, then retry or restart the app.</string>
+    <string name="issue_offline_desc">The Quran pages are not downloaded yet. Please turn on Wi-Fi or mobile data. The download will start automatically.</string>
+    <string name="issue_storage_title">Not enough storage</string>
+    <string name="issue_storage_desc">Please free up at least %1$d MB on your device to download the Quran, then try again.</string>
+    <string name="issue_wifi_title">Waiting for Wi-Fi</string>
+    <string name="issue_wifi_desc">The download is paused. Please connect to Wi-Fi, or continue with mobile data.</string>
+    <string name="issue_play_title">Google Play is not responding</string>
+    <string name="issue_play_desc">The Quran pages are downloaded through Google Play. Please make sure the app is installed from Google Play, then try again or restart the app.</string>
+    <string name="issue_failed_title">Quran is not downloaded</string>
+    <string name="issue_failed_desc">The download was interrupted. Please check your internet connection and try again. If it still does not work, restart the app.</string>
+    <string name="how_to_fix">How to fix it</string>
+    <string name="step_internet">Turn on Wi-Fi or mobile data</string>
+    <string name="step_storage">Make sure your device has free storage</string>
+    <string name="step_restart">Retry, or restart the app</string>
+    <string name="internet_settings">Open internet settings</string>
+    <string name="free_up_space">Free up space</string>
+    <string name="open_google_play">Open Google Play</string>
+    <string name="use_mobile_data">Use mobile data</string>
+    <string name="restart_app">Restart the app</string>
+    <string name="banner_not_downloaded">Quran is not downloaded yet</string>
+    <string name="banner_turn_on_internet">Turn on your internet to download it</string>
+    <string name="download_still_failing">Still not downloaded. Please wait a moment and try again, or restart the app.</string>
+    <string name="issue_error_code">Error code: %1$d</string>
+
+    <!-- Uthmani redesign -->
+    <string name="quran_kareem" translatable="false">القرآن الكريم</string>
+    <string name="preparing_mushaf">Preparing your Mushaf…</string>
+    <string name="skip">Skip</string>
+    <string name="back">Back</string>
+    <string name="home_headline">Continue your journey with the Quran</string>
+    <string name="quick_access">Quick access</string>
+    <string name="about_mushaf">About this Mushaf</string>
+    <string name="about_mushaf_desc">The Uthmani script Mushaf, page by page, the way it is printed. Pinch to zoom, swipe to turn pages.</string>
+    <string name="stat_pages">Pages</string>
+    <string name="stat_juz">Juz</string>
+    <string name="stat_surahs">Surahs</string>
+    <string name="go_to_page_range">Jump to any page from 1 to %1$d</string>
+    <string name="percent_completed">%1$d%% read</string>
+    <string name="onboard_chip_read">Uthmani Mushaf</string>
+    <string name="onboard_chip_browse">Surah &amp; Juz</string>
+    <string name="onboard_chip_save">Bookmarks</string>
+    <string name="onboard_title_read">Read the Uthmani Mushaf</string>
+    <string name="onboard_message_read">All 521 pages in the familiar Uthmani script, crisp and easy on the eyes.</string>
+    <string name="onboard_title_browse">Find any Surah or Juz</string>
+    <string name="onboard_message_browse">Jump straight to a Surah, a Juz or a page number in a single tap.</string>
+    <string name="onboard_title_save">Pick up where you left off</string>
+    <string name="onboard_message_save">Your last page is remembered. Bookmark pages and keep your favorite Surahs close.</string>
+</resources>

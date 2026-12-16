@@ -1,0 +1,160 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Common -->
+    <string name="continue_text">Devam</string>
+    <string name="cancel">İptal</string>
+    <string name="delete">Sil</string>
+    <string name="retry">Tekrar dene</string>
+    <string name="done">Bitti</string>
+    <string name="close">Kapat</string>
+    <string name="open_text">Aç</string>
+    <string name="download">İndir</string>
+    <string name="downloading">İndiriliyor…</string>
+    <string name="downloaded">İndirildi</string>
+    <string name="selected">Seçildi</string>
+    <string name="use_this">Bunu kullan</string>
+    <string name="enter">Git</string>
+    <string name="loading">Yükleniyor…</string>
+    <string name="percentage">%%%1$d</string>
+
+    <!-- Startup -->
+    <string name="select_language">Dilinizi seçin</string>
+    <string name="select_language_desc">İstediğiniz zaman Ayarlar\'dan değiştirebilirsiniz</string>
+
+    <!-- Home -->
+    <string name="nav_quran">Kur\'an</string>
+    <string name="nav_settings">Ayarlar</string>
+    <string name="assalamu_alaikum">Selamün Aleyküm</string>
+    <string name="continue_reading">Okumaya devam et</string>
+    <string name="start_reading">Okumaya başla</string>
+    <string name="juz_page">%1$d. Cüz · Sayfa %2$d</string>
+    <string name="mushaf_style">Mushaf stili</string>
+    <string name="mushaf_style_desc">Tercih ettiğiniz stili seçin</string>
+    <string name="change">Değiştir</string>
+    <string name="tab_surah">Sure</string>
+    <string name="tab_juz">Cüz</string>
+    <string name="tab_favorite">Favoriler</string>
+    <string name="browse_quran">Kur\'an\'a göz at</string>
+    <string name="last_read">Son okunan</string>
+    <string name="resume">Devam et</string>
+    <string name="go_to_page_desc">Numaraya git</string>
+    <string name="search">Ara</string>
+    <string name="search_hint">Ad veya numaraya göre ara</string>
+    <string name="no_results">Sonuç bulunamadı</string>
+    <string name="mushaf_not_downloaded_title">%1$s indirilmedi</string>
+    <string name="mushaf_not_downloaded_desc">Bu stilde okumak için önce %1$s indirin veya cihazınızda zaten bulunan %2$s ile devam edin.</string>
+    <string name="use_default">Varsayılanı kullan</string>
+    <string name="surah_count">114 Sure</string>
+    <string name="juz_count">30 Cüz</string>
+    <string name="favorites_desc">Kayıtlı sure ve cüzler</string>
+    <string name="surah_subtitle">%1$s · %2$d Ayet</string>
+    <string name="page_no">Sayfa %1$d</string>
+    <string name="no_favorites">Henüz favori yok</string>
+    <string name="no_favorites_desc">Buraya eklemek için herhangi bir Sure veya Cüz\'deki yıldıza dokunun.</string>
+    <string name="header_surah">Sure</string>
+    <string name="header_juz">Cüz</string>
+    <string name="juz_number">%1$d. Cüz</string>
+    <string name="default_surah">Sure</string>
+
+    <!-- Mushaf formats -->
+    <string name="black_white">Siyah Beyaz</string>
+    <string name="colored_quran">Renkli</string>
+    <string name="tajweed_quran">Tecvidli</string>
+    <string name="black_white_desc">Klasik 15 satırlık Mushaf · küçük boyut</string>
+    <string name="colored_quran_desc">Yumuşak vurgulu renkli sayfalar</string>
+    <string name="tajweed_quran_desc">Renk kodlu tecvid kuralları</string>
+    <string name="choose_mushaf">Mushaf Seçin</string>
+    <string name="choose_mushaf_desc">Siyah Beyaz varsayılan olarak indirilir. Renkli veya Tecvidli Mushaf\'ı istediğiniz zaman indirebilirsiniz.</string>
+    <string name="remove_quran_title">%1$s kaldırılsın mı?</string>
+    <string name="remove_quran_desc">İndirilen sayfalar bu cihazdan silinecek. İstediğiniz zaman tekrar indirebilirsiniz.</string>
+
+    <!-- Download -->
+    <string name="preparing_quran">Kur\'an\'ınız hazırlanıyor</string>
+    <string name="preparing_quran_desc">%1$s sayfaları indiriliyor. Bu yalnızca bir kez yapılır.</string>
+    <string name="download_failed">İndirme başarısız</string>
+    <string name="download_failed_desc">Lütfen internet bağlantınızı kontrol edip tekrar deneyin.</string>
+    <string name="no_internet">İnternet bağlantısı yok</string>
+    <string name="default_download_banner">Siyah Beyaz Kur\'an indiriliyor…</string>
+
+    <!-- Reader -->
+    <string name="horizontal">Yatay</string>
+    <string name="vertical">Dikey</string>
+    <string name="eye_shield">Göz koruma</string>
+    <string name="night">Gece</string>
+    <string name="day">Gündüz</string>
+    <string name="settings">Ayarlar</string>
+    <string name="go_to_page">Sayfaya git</string>
+    <string name="page_x">Sayfa %1$d</string>
+    <string name="reading_settings">Okuma ayarları</string>
+    <string name="quick_toolbar">Hızlı araç çubuğu</string>
+    <string name="quick_toolbar_desc">Sayfa açıldığında kontrolleri göster</string>
+    <string name="page_vibration">Sayfa titreşimi</string>
+    <string name="page_vibration_desc">Sayfa çevrilirken hafifçe titret</string>
+    <string name="page_sound">Sayfa sesi</string>
+    <string name="page_sound_desc">Sayfa çevrilirken kâğıt sesi çal</string>
+    <string name="keep_screen_on">Ekranı açık tut</string>
+    <string name="keep_screen_on_desc">Okurken ekranın kapanmasını engelle</string>
+    <string name="page_range">Sayfa %1$d – %2$d</string>
+
+    <!-- Settings -->
+    <string name="general">Genel</string>
+    <string name="language">Dil</string>
+    <string name="theme">Tema</string>
+    <string name="theme_system">Sistem varsayılanı</string>
+    <string name="theme_light">Açık</string>
+    <string name="theme_dark">Koyu</string>
+    <string name="reading">Okuma</string>
+    <string name="support_us">Destek</string>
+    <string name="feedback">Geri bildirim</string>
+    <string name="feedback_desc">Nasıl daha iyi olabileceğimizi bize söyleyin</string>
+    <string name="rate_us">Bizi puanlayın</string>
+    <string name="rate_us_desc">Puanınız başkalarının uygulamayı bulmasına yardımcı olur</string>
+    <string name="share_app">Uygulamayı paylaş</string>
+    <string name="share_app_desc">Sevabı ailenizle ve arkadaşlarınızla paylaşın</string>
+    <string name="privacy_policy">Gizlilik politikası</string>
+    <string name="about">Hakkında</string>
+    <string name="version">Sürüm %1$s</string>
+    <string name="feedback_subject">Geri bildirim: %1$s</string>
+    <string name="no_app_found">Bu işlemi tamamlayacak uygulama bulunamadı</string>
+    <string name="exit_title">Uygulamadan çıkılsın mı?</string>
+    <string name="exit_desc">Allah kıraatinizi kabul etsin.</string>
+    <string name="exit">Çıkış</string>
+    <string name="search_language"><![CDATA[Dil ara]]></string>
+    <string name="nothing_found"><![CDATA[Sonuç bulunamadı]]></string>
+    <string name="apply"><![CDATA[Uygula]]></string>
+    <string name="next">Sonraki</string>
+    <string name="uthmani_script">Uthmani</string>
+    <string name="uthmani_script_desc">Uthmani script used across the Arab world</string>
+
+    <!-- Download states -->
+    <string name="downloading_quran">Kuran’ınız indiriliyor</string>
+    <string name="download_connecting">Google Play’e bağlanılıyor…</string>
+    <string name="download_finishing">Sayfalar hazırlanıyor…</string>
+    <string name="download_tip_internet">İndirme bitene kadar internetinizi açık tutun</string>
+    <string name="download_tip_background">Geri dönebilirsiniz, indirme devam eder</string>
+    <string name="download_tip_offline">Sonrasında internetsiz istediğiniz zaman okuyun</string>
+    <string name="download_slow">İndirme normalden uzun sürüyor. İnternet bağlantınızı kontrol edin, ardından tekrar deneyin veya uygulamayı yeniden başlatın.</string>
+    <string name="issue_offline_desc">Kuran sayfaları henüz indirilmedi. Lütfen Wi-Fi veya mobil veriyi açın. İndirme otomatik olarak başlayacaktır.</string>
+    <string name="issue_storage_title">Yeterli depolama alanı yok</string>
+    <string name="issue_storage_desc">Kuran’ı indirmek için cihazınızda en az %1$d MB yer açın, ardından tekrar deneyin.</string>
+    <string name="issue_wifi_title">Wi-Fi bekleniyor</string>
+    <string name="issue_wifi_desc">İndirme duraklatıldı. Wi-Fi’ye bağlanın veya mobil veriyle devam edin.</string>
+    <string name="issue_play_title">Google Play yanıt vermiyor</string>
+    <string name="issue_play_desc">Kuran sayfaları Google Play üzerinden indirilir. Uygulamanın Google Play’den yüklendiğinden emin olun, ardından tekrar deneyin veya uygulamayı yeniden başlatın.</string>
+    <string name="issue_failed_title">Kuran indirilemedi</string>
+    <string name="issue_failed_desc">İndirme kesintiye uğradı. İnternet bağlantınızı kontrol edip tekrar deneyin. Yine olmazsa uygulamayı yeniden başlatın.</string>
+    <string name="how_to_fix">Nasıl düzeltilir</string>
+    <string name="step_internet">Wi-Fi veya mobil veriyi açın</string>
+    <string name="step_storage">Cihazınızda boş alan olduğundan emin olun</string>
+    <string name="step_restart">Tekrar deneyin veya uygulamayı yeniden başlatın</string>
+    <string name="internet_settings">İnternet ayarlarını aç</string>
+    <string name="free_up_space">Yer aç</string>
+    <string name="open_google_play">Google Play’i aç</string>
+    <string name="use_mobile_data">Mobil veri kullan</string>
+    <string name="restart_app">Uygulamayı yeniden başlat</string>
+    <string name="banner_not_downloaded">Kuran henüz indirilmedi</string>
+    <string name="banner_turn_on_internet">İndirmek için interneti açın</string>
+    <string name="download_still_failing">Henüz indirilmedi. Biraz bekleyip tekrar deneyin veya uygulamayı yeniden başlatın.</string>
+    <string name="issue_error_code">Hata kodu: %1$d</string>
+</resources>

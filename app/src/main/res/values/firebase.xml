@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="default_notification_channel_id" translatable="false">uthmani_quran_notification_channel</string>
+    <string name="default_notification_channel_name" translatable="false">Al-Quran</string>
+    <string name="default_notification_channel_group_name" translatable="false">com.uthmani.quran.holyquran_group_name</string>
+</resources>

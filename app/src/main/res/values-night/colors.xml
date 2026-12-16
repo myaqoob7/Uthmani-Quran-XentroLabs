@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="primary">#6CCFAE</color>
+    <color name="primaryDark">#073F31</color>
+    <color name="primaryContainer">#123B31</color>
+    <color name="onPrimary">#022A20</color>
+    <color name="onPrimaryContainer">#C3EEDF</color>
+    <color name="accent">#E0C074</color>
+    <color name="accentContainer">#3A2E12</color>
+    <color name="onAccentContainer">#F4E3B4</color>
+    <color name="accentText">#E0C074</color>
+
+    <color name="background">#0B1310</color>
+    <color name="surface">#131D19</color>
+    <color name="surfaceVariant">#1B2722</color>
+    <color name="surfaceRaised">#17221E</color>
+    <color name="onSurface">#E6EEEA</color>
+    <color name="textSecondary">#A5B4AD</color>
+    <color name="textTertiary">#75847D</color>
+    <color name="divider">#22302A</color>
+    <color name="stroke">#2C3B35</color>
+    <color name="error">#F2B8B5</color>
+    <color name="errorContainer">#601410</color>
+
+    <color name="heroStart">#0D4F3E</color>
+    <color name="heroMid">#083A2E</color>
+    <color name="heroEnd">#03180F</color>
+    <color name="watermark">#146CCFAE</color>
+
+    <color name="tintEmerald">#143A30</color>
+    <color name="iconEmerald">#7FD8B9</color>
+    <color name="tintGold">#3A2F14</color>
+    <color name="iconGold">#E6C77E</color>
+    <color name="tintTeal">#123236</color>
+    <color name="iconTeal">#7CCCD6</color>
+    <color name="tintRose">#3A1C20</color>
+    <color name="iconRose">#F0A7AE</color>
+    <color name="tintIndigo">#1E2340</color>
+    <color name="iconIndigo">#AAB4F0</color>
+    <color name="tintSand">#36261A</color>
+    <color name="iconSand">#EDB585</color>
+
+    <color name="progressTrack">#26342E</color>
+
+    <color name="depthTop">#1C2A24</color>
+    <color name="depthBottom">#141F1B</color>
+    <color name="depthLip">#050A08</color>
+    <color name="depthHighlight">#2A3B34</color>
+    <color name="depthPressed">#22322B</color>
+    <color name="btnPrimaryTop">#86DDBF</color>
+    <color name="btnPrimaryBottom">#5BBE9C</color>
+    <color name="btnPrimaryLip">#2B7A60</color>
+</resources>

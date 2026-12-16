@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- lower edge: gives the surface its thickness -->
+    <item android:top="3dp">
+        <shape android:shape="rectangle">
+            <solid android:color="@color/depthLip" />
+            <corners android:radius="16dp" />
+        </shape>
+    </item>
+    <!-- face -->
+    <item android:bottom="3dp">
+        <shape android:shape="rectangle">
+            <gradient android:angle="270" android:endColor="@color/depthBottom" android:startColor="@color/depthTop" />
+            <stroke android:width="1dp" android:color="@color/depthHighlight" />
+            <corners android:radius="16dp" />
+        </shape>
+    </item>
+</layer-list>

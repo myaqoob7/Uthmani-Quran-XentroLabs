@@ -1,0 +1,129 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Common -->
+    <string name="continue_text">Weiter</string>
+    <string name="cancel">Abbrechen</string>
+    <string name="delete">Löschen</string>
+    <string name="retry">Wiederholen</string>
+    <string name="done">Fertig</string>
+    <string name="close">Schließen</string>
+    <string name="open_text">Öffnen</string>
+    <string name="download">Herunterladen</string>
+    <string name="downloading">Wird heruntergeladen…</string>
+    <string name="downloaded">Heruntergeladen</string>
+    <string name="selected">Ausgewählt</string>
+    <string name="use_this">Verwenden</string>
+    <string name="enter">Los</string>
+    <string name="loading">Wird geladen…</string>
+    <string name="percentage">%1$d\u00A0%%</string>
+
+    <!-- Startup -->
+    <string name="select_language">Sprache auswählen</string>
+    <string name="select_language_desc">Sie können sie jederzeit in den Einstellungen ändern</string>
+
+    <!-- Home -->
+    <string name="nav_quran">Koran</string>
+    <string name="nav_settings">Einstellungen</string>
+    <string name="assalamu_alaikum">Assalamu alaikum</string>
+    <string name="continue_reading">Weiterlesen</string>
+    <string name="start_reading">Lesen beginnen</string>
+    <string name="juz_page">Juz %1$d · Seite %2$d</string>
+    <string name="mushaf_style">Mushaf-Stil</string>
+    <string name="mushaf_style_desc">Wählen Sie Ihren bevorzugten Stil</string>
+    <string name="change">Ändern</string>
+    <string name="tab_surah">Suren</string>
+    <string name="tab_juz">Juz</string>
+    <string name="tab_favorite">Favoriten</string>
+    <string name="browse_quran">Den Koran durchsuchen</string>
+    <string name="last_read">Zuletzt gelesen</string>
+    <string name="resume">Fortsetzen</string>
+    <string name="go_to_page_desc">Per Nummer springen</string>
+    <string name="search">Suchen</string>
+    <string name="search_hint">Nach Name oder Nummer suchen</string>
+    <string name="no_results">Keine Ergebnisse gefunden</string>
+    <string name="mushaf_not_downloaded_title">%1$s ist nicht heruntergeladen</string>
+    <string name="mushaf_not_downloaded_desc">Lade zuerst %1$s herunter, um in diesem Stil zu lesen, oder nutze weiter %2$s, das bereits auf deinem Gerät ist.</string>
+    <string name="use_default">Standard verwenden</string>
+    <string name="surah_count">114 Suren</string>
+    <string name="juz_count">30 Juz</string>
+    <string name="favorites_desc">Gespeicherte Suren</string>
+    <string name="surah_subtitle">%1$s · %2$d Verse</string>
+    <string name="page_no">Seite %1$d</string>
+    <string name="no_favorites">Noch keine Favoriten</string>
+    <string name="no_favorites_desc">Tippen Sie bei einer Sure oder einem Juz auf den Stern, um sie hier zu speichern.</string>
+    <string name="header_surah">Sure</string>
+    <string name="header_juz">Juz</string>
+    <string name="juz_number">Juz %1$d</string>
+    <string name="default_surah">Sure</string>
+
+    <!-- Mushaf formats -->
+    <string name="black_white">Schwarz-Weiß</string>
+    <string name="colored_quran">Farbig</string>
+    <string name="tajweed_quran">Tajwid</string>
+    <string name="black_white_desc">Klassischer 15-Zeilen-Mushaf · kleiner Download</string>
+    <string name="colored_quran_desc">Farbige Seiten mit sanften Hervorhebungen</string>
+    <string name="tajweed_quran_desc">Farblich markierte Tajwid-Regeln</string>
+    <string name="choose_mushaf">Mushaf auswählen</string>
+    <string name="choose_mushaf_desc">Schwarz-Weiß wird standardmäßig heruntergeladen. Farbig oder Tajwid können Sie jederzeit herunterladen.</string>
+    <string name="remove_quran_title">%1$s entfernen?</string>
+    <string name="remove_quran_desc">Die heruntergeladenen Seiten werden von diesem Gerät gelöscht. Sie können sie jederzeit erneut herunterladen.</string>
+
+    <!-- Download -->
+    <string name="preparing_quran">Ihr Koran wird vorbereitet</string>
+    <string name="preparing_quran_desc">%1$s-Seiten werden heruntergeladen. Dies geschieht nur einmal.</string>
+    <string name="download_failed">Download fehlgeschlagen</string>
+    <string name="download_failed_desc">Bitte überprüfen Sie Ihre Internetverbindung und versuchen Sie es erneut.</string>
+    <string name="no_internet">Keine Internetverbindung</string>
+    <string name="default_download_banner">Schwarz-Weiß-Koran wird heruntergeladen…</string>
+
+    <!-- Reader -->
+    <string name="horizontal">Horizontal</string>
+    <string name="vertical">Vertikal</string>
+    <string name="eye_shield">Augenschutz</string>
+    <string name="night">Nacht</string>
+    <string name="day">Tag</string>
+    <string name="settings">Einstellungen</string>
+    <string name="go_to_page">Gehe zu Seite</string>
+    <string name="page_x">Seite %1$d</string>
+    <string name="reading_settings">Leseeinstellungen</string>
+    <string name="quick_toolbar">Schnellleiste</string>
+    <string name="quick_toolbar_desc">Steuerelemente beim Öffnen einer Seite anzeigen</string>
+    <string name="page_vibration">Vibration beim Blättern</string>
+    <string name="page_vibration_desc">Beim Umblättern leicht vibrieren</string>
+    <string name="page_sound">Blättergeräusch</string>
+    <string name="page_sound_desc">Beim Umblättern ein Papiergeräusch abspielen</string>
+    <string name="keep_screen_on">Bildschirm anlassen</string>
+    <string name="keep_screen_on_desc">Verhindert, dass sich der Bildschirm beim Lesen ausschaltet</string>
+    <string name="page_range">Seite %1$d – %2$d</string>
+
+    <!-- Settings -->
+    <string name="general">Allgemein</string>
+    <string name="language">Sprache</string>
+    <string name="theme">Design</string>
+    <string name="theme_system">Systemstandard</string>
+    <string name="theme_light">Hell</string>
+    <string name="theme_dark">Dunkel</string>
+    <string name="reading">Lesen</string>
+    <string name="support_us">Unterstützen</string>
+    <string name="feedback">Feedback</string>
+    <string name="feedback_desc">Sagen Sie uns, was wir verbessern können</string>
+    <string name="rate_us">Bewerten</string>
+    <string name="rate_us_desc">Ihre Bewertung hilft anderen, die App zu finden</string>
+    <string name="share_app">App teilen</string>
+    <string name="share_app_desc">Teilen Sie den Lohn mit Familie und Freunden</string>
+    <string name="privacy_policy">Datenschutzerklärung</string>
+    <string name="about">Über</string>
+    <string name="version">Version %1$s</string>
+    <string name="feedback_subject">Feedback: %1$s</string>
+    <string name="no_app_found">Keine App zum Ausführen dieser Aktion gefunden</string>
+    <string name="exit_title">App verlassen?</string>
+    <string name="exit_desc">Möge Allah Ihre Rezitation annehmen.</string>
+    <string name="exit">Beenden</string>
+    <string name="search_language"><![CDATA[Sprache suchen]]></string>
+    <string name="nothing_found"><![CDATA[Nichts gefunden]]></string>
+    <string name="apply"><![CDATA[Übernehmen]]></string>
+    <string name="next">Nächste</string>
+    <string name="uthmani_script">Uthmani</string>
+    <string name="uthmani_script_desc">Uthmani script used across the Arab world</string>
+</resources>

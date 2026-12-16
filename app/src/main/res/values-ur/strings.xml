@@ -1,0 +1,160 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Common -->
+    <string name="continue_text">جاری رکھیں</string>
+    <string name="cancel">منسوخ کریں</string>
+    <string name="delete">حذف کریں</string>
+    <string name="retry">دوبارہ کوشش کریں</string>
+    <string name="done">ہو گیا</string>
+    <string name="close">بند کریں</string>
+    <string name="open_text">کھولیں</string>
+    <string name="download">ڈاؤن لوڈ</string>
+    <string name="downloading">ڈاؤن لوڈ ہو رہا ہے…</string>
+    <string name="downloaded">ڈاؤن لوڈ ہو گیا</string>
+    <string name="selected">منتخب</string>
+    <string name="use_this">یہ استعمال کریں</string>
+    <string name="enter">جائیں</string>
+    <string name="loading">لوڈ ہو رہا ہے…</string>
+    <string name="percentage">\u200E%1$d%%\u200E</string>
+
+    <!-- Startup -->
+    <string name="select_language">اپنی زبان منتخب کریں</string>
+    <string name="select_language_desc">آپ اسے کسی بھی وقت ترتیبات سے تبدیل کر سکتے ہیں</string>
+
+    <!-- Home -->
+    <string name="nav_quran">قرآن</string>
+    <string name="nav_settings">ترتیبات</string>
+    <string name="assalamu_alaikum">السلام علیکم</string>
+    <string name="continue_reading">پڑھنا جاری رکھیں</string>
+    <string name="start_reading">پڑھنا شروع کریں</string>
+    <string name="juz_page">پارہ \u200E%1$d\u200E · صفحہ \u200E%2$d\u200E</string>
+    <string name="mushaf_style">مصحف کا انداز</string>
+    <string name="mushaf_style_desc">اپنا پسندیدہ انداز منتخب کریں</string>
+    <string name="change">تبدیل کریں</string>
+    <string name="tab_surah">سورتیں</string>
+    <string name="tab_juz">پارے</string>
+    <string name="tab_favorite">پسندیدہ</string>
+    <string name="browse_quran">قرآن دیکھیں</string>
+    <string name="last_read">آخری مطالعہ</string>
+    <string name="resume">جاری رکھیں</string>
+    <string name="go_to_page_desc">نمبر سے جائیں</string>
+    <string name="search">تلاش</string>
+    <string name="search_hint">نام یا نمبر سے تلاش کریں</string>
+    <string name="no_results">کوئی نتیجہ نہیں ملا</string>
+    <string name="mushaf_not_downloaded_title">‎%1$s‎ ڈاؤن لوڈ نہیں ہوا</string>
+    <string name="mushaf_not_downloaded_desc">اس انداز میں پڑھنے کے لیے پہلے ‎%1$s‎ ڈاؤن لوڈ کریں، یا اپنے آلے پر موجود ‎%2$s‎ استعمال کرتے رہیں۔</string>
+    <string name="use_default">ڈیفالٹ استعمال کریں</string>
+    <string name="surah_count">114 سورتیں</string>
+    <string name="juz_count">30 پارے</string>
+    <string name="favorites_desc">محفوظ سورتیں اور پارے</string>
+    <string name="surah_subtitle">\u200E%1$s\u200E · \u200E%2$d\u200E آیات</string>
+    <string name="page_no">صفحہ \u200E%1$d\u200E</string>
+    <string name="no_favorites">ابھی کوئی پسندیدہ نہیں</string>
+    <string name="no_favorites_desc">کسی بھی سورت یا پارے پر ستارہ دبائیں تاکہ وہ یہاں محفوظ ہو جائے۔</string>
+    <string name="header_surah">سورت</string>
+    <string name="header_juz">پارہ</string>
+    <string name="juz_number">پارہ \u200E%1$d\u200E</string>
+    <string name="default_surah">سورت</string>
+
+    <!-- Mushaf formats -->
+    <string name="black_white">سیاہ و سفید</string>
+    <string name="colored_quran">رنگین</string>
+    <string name="tajweed_quran">تجوید</string>
+    <string name="black_white_desc">کلاسیکی \u200E15\u200E سطری مصحف · ہلکا ڈاؤن لوڈ</string>
+    <string name="colored_quran_desc">ہلکے نمایاں رنگوں کے ساتھ رنگین صفحات</string>
+    <string name="tajweed_quran_desc">رنگوں سے واضح تجوید کے قواعد</string>
+    <string name="choose_mushaf">مصحف منتخب کریں</string>
+    <string name="choose_mushaf_desc">سیاہ و سفید بطورِ طے شدہ ڈاؤن لوڈ ہوتا ہے۔ رنگین یا تجوید کسی بھی وقت ڈاؤن لوڈ کریں۔</string>
+    <string name="remove_quran_title">\u200E%1$s\u200E ہٹائیں؟</string>
+    <string name="remove_quran_desc">ڈاؤن لوڈ شدہ صفحات اس ڈیوائس سے حذف ہو جائیں گے۔ آپ انہیں کسی بھی وقت دوبارہ ڈاؤن لوڈ کر سکتے ہیں۔</string>
+
+    <!-- Download -->
+    <string name="preparing_quran">آپ کا قرآن تیار کیا جا رہا ہے</string>
+    <string name="preparing_quran_desc">\u200E%1$s\u200E صفحات ڈاؤن لوڈ ہو رہے ہیں۔ یہ صرف ایک بار ہوتا ہے۔</string>
+    <string name="download_failed">ڈاؤن لوڈ ناکام ہو گیا</string>
+    <string name="download_failed_desc">براہِ کرم اپنا انٹرنیٹ کنکشن چیک کریں اور دوبارہ کوشش کریں۔</string>
+    <string name="no_internet">انٹرنیٹ کنکشن نہیں ہے</string>
+    <string name="default_download_banner">سیاہ و سفید قرآن ڈاؤن لوڈ ہو رہا ہے…</string>
+
+    <!-- Reader -->
+    <string name="horizontal">افقی</string>
+    <string name="vertical">عمودی</string>
+    <string name="eye_shield">آنکھ کی حفاظت</string>
+    <string name="night">رات</string>
+    <string name="day">دن</string>
+    <string name="settings">ترتیبات</string>
+    <string name="go_to_page">صفحے پر جائیں</string>
+    <string name="page_x">صفحہ \u200E%1$d\u200E</string>
+    <string name="reading_settings">پڑھنے کی ترتیبات</string>
+    <string name="quick_toolbar">فوری ٹول بار</string>
+    <string name="quick_toolbar_desc">صفحہ کھلنے پر کنٹرولز دکھائیں</string>
+    <string name="page_vibration">صفحے کی وائبریشن</string>
+    <string name="page_vibration_desc">صفحہ پلٹتے وقت ہلکی وائبریشن کریں</string>
+    <string name="page_sound">صفحے کی آواز</string>
+    <string name="page_sound_desc">صفحہ پلٹتے وقت کاغذ کی آواز چلائیں</string>
+    <string name="keep_screen_on">اسکرین آن رکھیں</string>
+    <string name="keep_screen_on_desc">پڑھتے وقت اسکرین کو بند ہونے سے روکیں</string>
+    <string name="page_range">صفحہ \u200E%1$d\u200E – \u200E%2$d\u200E</string>
+
+    <!-- Settings -->
+    <string name="general">عمومی</string>
+    <string name="language">زبان</string>
+    <string name="theme">تھیم</string>
+    <string name="theme_system">سسٹم ڈیفالٹ</string>
+    <string name="theme_light">روشن</string>
+    <string name="theme_dark">تاریک</string>
+    <string name="reading">مطالعہ</string>
+    <string name="support_us">تعاون</string>
+    <string name="feedback">رائے</string>
+    <string name="feedback_desc">ہمیں بتائیں کہ ہم کیسے بہتر ہو سکتے ہیں</string>
+    <string name="rate_us">ہمیں ریٹ کریں</string>
+    <string name="rate_us_desc">آپ کی ریٹنگ دوسروں کو ایپ تلاش کرنے میں مدد دیتی ہے</string>
+    <string name="share_app">ایپ شیئر کریں</string>
+    <string name="share_app_desc">اہلِ خانہ اور دوستوں کو بھی ثواب میں شریک کریں</string>
+    <string name="privacy_policy">رازداری کی پالیسی</string>
+    <string name="about">ایپ کے بارے میں</string>
+    <string name="version">ورژن \u200E%1$s\u200E</string>
+    <string name="feedback_subject">رائے: \u200E%1$s\u200E</string>
+    <string name="no_app_found">یہ عمل مکمل کرنے کے لیے کوئی ایپ نہیں ملی</string>
+    <string name="exit_title">ایپ سے باہر جائیں؟</string>
+    <string name="exit_desc">اللہ آپ کی تلاوت قبول فرمائے۔</string>
+    <string name="exit">باہر نکلیں</string>
+    <string name="search_language"><![CDATA[زبان تلاش کریں]]></string>
+    <string name="nothing_found"><![CDATA[کچھ نہیں ملا]]></string>
+    <string name="apply"><![CDATA[لاگو کریں]]></string>
+    <string name="next">اگلا</string>
+    <string name="uthmani_script">Uthmani</string>
+    <string name="uthmani_script_desc">Uthmani script used across the Arab world</string>
+
+    <!-- Download states -->
+    <string name="downloading_quran">آپ کا قرآن ڈاؤن لوڈ ہو رہا ہے</string>
+    <string name="download_connecting">گوگل پلے سے رابطہ ہو رہا ہے…</string>
+    <string name="download_finishing">صفحات تیار کیے جا رہے ہیں…</string>
+    <string name="download_tip_internet">ڈاؤن لوڈ مکمل ہونے تک انٹرنیٹ آن رکھیں</string>
+    <string name="download_tip_background">آپ واپس جا سکتے ہیں، ڈاؤن لوڈ جاری رہے گا</string>
+    <string name="download_tip_offline">اس کے بعد بغیر انٹرنیٹ کسی بھی وقت پڑھیں</string>
+    <string name="download_slow">ڈاؤن لوڈ میں معمول سے زیادہ وقت لگ رہا ہے۔ انٹرنیٹ کنکشن چیک کریں، پھر دوبارہ کوشش کریں یا ایپ دوبارہ شروع کریں۔</string>
+    <string name="issue_offline_desc">قرآن کے صفحات ابھی ڈاؤن لوڈ نہیں ہوئے۔ براہِ کرم وائی فائی یا موبائل ڈیٹا آن کریں۔ ڈاؤن لوڈ خود بخود شروع ہو جائے گا۔</string>
+    <string name="issue_storage_title">اسٹوریج کافی نہیں ہے</string>
+    <string name="issue_storage_desc">قرآن ڈاؤن لوڈ کرنے کے لیے اپنے فون میں کم از کم %1$d MB جگہ خالی کریں، پھر دوبارہ کوشش کریں۔</string>
+    <string name="issue_wifi_title">وائی فائی کا انتظار ہے</string>
+    <string name="issue_wifi_desc">ڈاؤن لوڈ رکا ہوا ہے۔ وائی فائی سے جڑیں یا موبائل ڈیٹا سے جاری رکھیں۔</string>
+    <string name="issue_play_title">گوگل پلے جواب نہیں دے رہا</string>
+    <string name="issue_play_desc">قرآن کے صفحات گوگل پلے سے ڈاؤن لوڈ ہوتے ہیں۔ یقینی بنائیں کہ ایپ گوگل پلے سے انسٹال ہے، پھر دوبارہ کوشش کریں یا ایپ دوبارہ شروع کریں۔</string>
+    <string name="issue_failed_title">قرآن ڈاؤن لوڈ نہیں ہوا</string>
+    <string name="issue_failed_desc">ڈاؤن لوڈ میں رکاوٹ آ گئی۔ انٹرنیٹ کنکشن چیک کریں اور دوبارہ کوشش کریں۔ اگر پھر بھی نہ ہو تو ایپ دوبارہ شروع کریں۔</string>
+    <string name="how_to_fix">اسے کیسے ٹھیک کریں</string>
+    <string name="step_internet">وائی فائی یا موبائل ڈیٹا آن کریں</string>
+    <string name="step_storage">یقینی بنائیں کہ فون میں جگہ خالی ہے</string>
+    <string name="step_restart">دوبارہ کوشش کریں یا ایپ دوبارہ شروع کریں</string>
+    <string name="internet_settings">انٹرنیٹ کی ترتیبات کھولیں</string>
+    <string name="free_up_space">جگہ خالی کریں</string>
+    <string name="open_google_play">گوگل پلے کھولیں</string>
+    <string name="use_mobile_data">موبائل ڈیٹا استعمال کریں</string>
+    <string name="restart_app">ایپ دوبارہ شروع کریں</string>
+    <string name="banner_not_downloaded">قرآن ابھی ڈاؤن لوڈ نہیں ہوا</string>
+    <string name="banner_turn_on_internet">ڈاؤن لوڈ کرنے کے لیے انٹرنیٹ آن کریں</string>
+    <string name="download_still_failing">ابھی تک ڈاؤن لوڈ نہیں ہوا۔ تھوڑی دیر انتظار کر کے دوبارہ کوشش کریں، یا ایپ دوبارہ شروع کریں۔</string>
+    <string name="issue_error_code">خرابی کوڈ: %1$d</string>
+</resources>

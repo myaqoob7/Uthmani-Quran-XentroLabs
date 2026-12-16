@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- ______________ Ads ______________ -->
+    <color name="adBackground">#F1EDE2</color>
+    <color name="onAdColor">#13201B</color>
+
+    <!-- ______________ Premium (dark emerald in both themes) ______________ -->
+    <color name="premium_background">#041F18</color>
+</resources>

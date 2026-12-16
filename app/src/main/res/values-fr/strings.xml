@@ -1,0 +1,160 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Common -->
+    <string name="continue_text">Continuer</string>
+    <string name="cancel">Annuler</string>
+    <string name="delete">Supprimer</string>
+    <string name="retry">Réessayer</string>
+    <string name="done">Terminé</string>
+    <string name="close">Fermer</string>
+    <string name="open_text">Ouvrir</string>
+    <string name="download">Télécharger</string>
+    <string name="downloading">Téléchargement…</string>
+    <string name="downloaded">Téléchargé</string>
+    <string name="selected">Sélectionné</string>
+    <string name="use_this">Utiliser</string>
+    <string name="enter">Aller</string>
+    <string name="loading">Chargement…</string>
+    <string name="percentage">%1$d\u202F%%</string>
+
+    <!-- Startup -->
+    <string name="select_language">Choisissez votre langue</string>
+    <string name="select_language_desc">Vous pourrez la modifier à tout moment dans les paramètres</string>
+
+    <!-- Home -->
+    <string name="nav_quran">Coran</string>
+    <string name="nav_settings">Paramètres</string>
+    <string name="assalamu_alaikum">Assalamou alaykoum</string>
+    <string name="continue_reading">Reprendre la lecture</string>
+    <string name="start_reading">Commencer la lecture</string>
+    <string name="juz_page">Juz %1$d · Page %2$d</string>
+    <string name="mushaf_style">Style du Mushaf</string>
+    <string name="mushaf_style_desc">Choisissez votre style préféré</string>
+    <string name="change">Modifier</string>
+    <string name="tab_surah">Sourates</string>
+    <string name="tab_juz">Juz</string>
+    <string name="tab_favorite">Favoris</string>
+    <string name="browse_quran">Parcourir le Coran</string>
+    <string name="last_read">Dernière lecture</string>
+    <string name="resume">Reprendre</string>
+    <string name="go_to_page_desc">Aller par numéro</string>
+    <string name="search">Rechercher</string>
+    <string name="search_hint">Rechercher par nom ou numéro</string>
+    <string name="no_results">Aucun résultat</string>
+    <string name="mushaf_not_downloaded_title">%1$s n’est pas téléchargé</string>
+    <string name="mushaf_not_downloaded_desc">Téléchargez d’abord %1$s pour lire dans ce style, ou continuez avec %2$s, déjà sur votre appareil.</string>
+    <string name="use_default">Utiliser par défaut</string>
+    <string name="surah_count">114 sourates</string>
+    <string name="juz_count">30 juz</string>
+    <string name="favorites_desc">Sourates enregistrées</string>
+    <string name="surah_subtitle">%1$s · %2$d versets</string>
+    <string name="page_no">Page %1$d</string>
+    <string name="no_favorites">Aucun favori pour l’instant</string>
+    <string name="no_favorites_desc">Touchez l’étoile d’une sourate ou d’un juz pour l’ajouter ici.</string>
+    <string name="header_surah">Sourate</string>
+    <string name="header_juz">Juz</string>
+    <string name="juz_number">Juz %1$d</string>
+    <string name="default_surah">Sourate</string>
+
+    <!-- Mushaf formats -->
+    <string name="black_white">Noir et blanc</string>
+    <string name="colored_quran">Couleur</string>
+    <string name="tajweed_quran">Tajwid</string>
+    <string name="black_white_desc">Mushaf classique de 15 lignes · téléchargement léger</string>
+    <string name="colored_quran_desc">Pages en couleur avec des surlignages doux</string>
+    <string name="tajweed_quran_desc">Règles de tajwid codées par couleur</string>
+    <string name="choose_mushaf">Choisir un Mushaf</string>
+    <string name="choose_mushaf_desc">La version noir et blanc est téléchargée par défaut. Téléchargez la version couleur ou tajwid à tout moment.</string>
+    <string name="remove_quran_title">Supprimer %1$s\u202F?</string>
+    <string name="remove_quran_desc">Les pages téléchargées seront supprimées de cet appareil. Vous pourrez les télécharger à nouveau à tout moment.</string>
+
+    <!-- Download -->
+    <string name="preparing_quran">Préparation de votre Coran</string>
+    <string name="preparing_quran_desc">Téléchargement des pages %1$s. Cette opération n’a lieu qu’une seule fois.</string>
+    <string name="download_failed">Échec du téléchargement</string>
+    <string name="download_failed_desc">Veuillez vérifier votre connexion Internet et réessayer.</string>
+    <string name="no_internet">Aucune connexion Internet</string>
+    <string name="default_download_banner">Téléchargement du Coran noir et blanc…</string>
+
+    <!-- Reader -->
+    <string name="horizontal">Horizontal</string>
+    <string name="vertical">Vertical</string>
+    <string name="eye_shield">Confort visuel</string>
+    <string name="night">Nuit</string>
+    <string name="day">Jour</string>
+    <string name="settings">Paramètres</string>
+    <string name="go_to_page">Aller à la page</string>
+    <string name="page_x">Page %1$d</string>
+    <string name="reading_settings">Paramètres de lecture</string>
+    <string name="quick_toolbar">Barre d’outils rapide</string>
+    <string name="quick_toolbar_desc">Afficher les commandes à l’ouverture d’une page</string>
+    <string name="page_vibration">Vibration des pages</string>
+    <string name="page_vibration_desc">Vibrer légèrement en tournant une page</string>
+    <string name="page_sound">Son des pages</string>
+    <string name="page_sound_desc">Jouer un bruit de papier en tournant une page</string>
+    <string name="keep_screen_on">Garder l’écran allumé</string>
+    <string name="keep_screen_on_desc">Empêcher la mise en veille de l’écran pendant la lecture</string>
+    <string name="page_range">Pages %1$d – %2$d</string>
+
+    <!-- Settings -->
+    <string name="general">Général</string>
+    <string name="language">Langue</string>
+    <string name="theme">Thème</string>
+    <string name="theme_system">Par défaut du système</string>
+    <string name="theme_light">Clair</string>
+    <string name="theme_dark">Sombre</string>
+    <string name="reading">Lecture</string>
+    <string name="support_us">Soutien</string>
+    <string name="feedback">Commentaires</string>
+    <string name="feedback_desc">Dites-nous comment nous améliorer</string>
+    <string name="rate_us">Notez-nous</string>
+    <string name="rate_us_desc">Votre note aide d’autres personnes à découvrir l’application</string>
+    <string name="share_app">Partager l’application</string>
+    <string name="share_app_desc">Partagez la récompense avec votre famille et vos amis</string>
+    <string name="privacy_policy">Politique de confidentialité</string>
+    <string name="about">À propos</string>
+    <string name="version">Version %1$s</string>
+    <string name="feedback_subject">Commentaires\u202F: %1$s</string>
+    <string name="no_app_found">Aucune application trouvée pour effectuer cette action</string>
+    <string name="exit_title">Quitter l’application\u202F?</string>
+    <string name="exit_desc">Qu’Allah accepte votre récitation.</string>
+    <string name="exit">Quitter</string>
+    <string name="search_language"><![CDATA[Rechercher une langue]]></string>
+    <string name="nothing_found"><![CDATA[Aucun résultat]]></string>
+    <string name="apply"><![CDATA[Appliquer]]></string>
+    <string name="next">Suivant</string>
+    <string name="uthmani_script">Uthmani</string>
+    <string name="uthmani_script_desc">Uthmani script used across the Arab world</string>
+
+    <!-- Download states -->
+    <string name="downloading_quran">Téléchargement de votre Coran</string>
+    <string name="download_connecting">Connexion à Google Play…</string>
+    <string name="download_finishing">Préparation des pages…</string>
+    <string name="download_tip_internet">Gardez Internet activé jusqu’à la fin du téléchargement</string>
+    <string name="download_tip_background">Vous pouvez revenir en arrière, le téléchargement continue</string>
+    <string name="download_tip_offline">Ensuite, lisez à tout moment sans Internet</string>
+    <string name="download_slow">Le téléchargement prend plus de temps que d’habitude. Vérifiez votre connexion Internet, puis réessayez ou redémarrez l’application.</string>
+    <string name="issue_offline_desc">Les pages du Coran ne sont pas encore téléchargées. Activez le Wi-Fi ou les données mobiles. Le téléchargement démarrera automatiquement.</string>
+    <string name="issue_storage_title">Espace de stockage insuffisant</string>
+    <string name="issue_storage_desc">Libérez au moins %1$d Mo sur votre appareil pour télécharger le Coran, puis réessayez.</string>
+    <string name="issue_wifi_title">En attente du Wi-Fi</string>
+    <string name="issue_wifi_desc">Le téléchargement est en pause. Connectez-vous au Wi-Fi ou continuez avec les données mobiles.</string>
+    <string name="issue_play_title">Google Play ne répond pas</string>
+    <string name="issue_play_desc">Les pages du Coran sont téléchargées via Google Play. Vérifiez que l’application est installée depuis Google Play, puis réessayez ou redémarrez l’application.</string>
+    <string name="issue_failed_title">Le Coran n’est pas téléchargé</string>
+    <string name="issue_failed_desc">Le téléchargement a été interrompu. Vérifiez votre connexion Internet et réessayez. Si le problème persiste, redémarrez l’application.</string>
+    <string name="how_to_fix">Comment résoudre le problème</string>
+    <string name="step_internet">Activez le Wi-Fi ou les données mobiles</string>
+    <string name="step_storage">Vérifiez que votre appareil a de l’espace libre</string>
+    <string name="step_restart">Réessayez ou redémarrez l’application</string>
+    <string name="internet_settings">Ouvrir les paramètres Internet</string>
+    <string name="free_up_space">Libérer de l’espace</string>
+    <string name="open_google_play">Ouvrir Google Play</string>
+    <string name="use_mobile_data">Utiliser les données mobiles</string>
+    <string name="restart_app">Redémarrer l’application</string>
+    <string name="banner_not_downloaded">Le Coran n’est pas encore téléchargé</string>
+    <string name="banner_turn_on_internet">Activez Internet pour le télécharger</string>
+    <string name="download_still_failing">Toujours pas téléchargé. Patientez un instant et réessayez, ou redémarrez l’application.</string>
+    <string name="issue_error_code">Code d’erreur : %1$d</string>
+</resources>

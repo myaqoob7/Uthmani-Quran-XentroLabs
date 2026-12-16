@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 3D primary button -->
+<ripple xmlns:android="http://schemas.android.com/apk/res/android" android:color="@color/watermark">
+    <item>
+    <layer-list>
+        <!-- lower edge: gives the surface its thickness -->
+        <item android:top="4dp">
+            <shape android:shape="rectangle">
+                <solid android:color="@color/btnPrimaryLip" />
+                <corners android:radius="16dp" />
+            </shape>
+        </item>
+        <!-- face -->
+        <item android:bottom="4dp">
+            <shape android:shape="rectangle">
+                <gradient android:angle="270" android:endColor="@color/btnPrimaryBottom" android:startColor="@color/btnPrimaryTop" />
+                <stroke android:width="1dp" android:color="#33FFFFFF" />
+                <corners android:radius="16dp" />
+            </shape>
+        </item>
+    </layer-list>
+    </item>
+</ripple>

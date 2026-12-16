@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Reader: the page fills the screen, the bars float over it and hide on a tap -->
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/readerLight">
+
+    <FrameLayout
+        android:id="@+id/pager_container"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <androidx.viewpager2.widget.ViewPager2
+            android:id="@+id/view_pager"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent" />
+
+        <View
+            android:id="@+id/night_overlay"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:background="@color/eyeShield"
+            android:clickable="false"
+            android:focusable="false"
+            android:visibility="gone" />
+
+    </FrameLayout>
+
+    <!-- Top bar: back, Surah name, Juz and page, bookmark, reading settings -->
+    <LinearLayout
+        android:id="@+id/toolbar"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_gravity="top"
+        android:layout_marginHorizontal="@dimen/_10sdp"
+        android:layout_marginTop="@dimen/_8sdp"
+        android:background="@drawable/bg_reader_bar_bottom"
+        android:elevation="@dimen/_6sdp"
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:paddingHorizontal="@dimen/_6sdp"
+        android:paddingVertical="@dimen/_6sdp">
+
+        <ImageView
+            android:id="@+id/btn_back"
+            android:layout_width="@dimen/_34sdp"
+            android:layout_height="@dimen/_34sdp"
+            android:background="@drawable/bg_reader_icon_button"
+            android:contentDescription="@string/back"
+            android:padding="@dimen/_8sdp"
+            android:src="@drawable/ic_back"
+            app:tint="@color/readerOnBarLight" />
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginHorizontal="@dimen/_10sdp"
+            android:layout_weight="1"
+            android:orientation="vertical">
+
+            <com.google.android.material.textview.MaterialTextView
+                android:id="@+id/toolbar_title"
+                style="@style/Text.Title"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:ellipsize="end"
+                android:maxLines="1"
+                android:textColor="@color/readerOnBarLight"
+                android:textSize="@dimen/_13ssp"
+                tools:text="Al-Baqarah" />
+
+            <com.google.android.material.textview.MaterialTextView
+                android:id="@+id/toolbar_subtitle"
+                style="@style/Text.Caption"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:alpha="0.7"
+                android:maxLines="1"
+                android:textColor="@color/readerOnBarLight"
+                tools:text="Juz 1 · Page 5" />
+        </LinearLayout>
+
+        <!-- Saves the current page to the bookmarks, filled while it is bookmarked -->
+        <ImageView
+            android:id="@+id/btn_bookmark"
+            android:layout_width="@dimen/_34sdp"
+            android:layout_height="@dimen/_34sdp"
+            android:background="@drawable/bg_reader_icon_button"
+            android:contentDescription="@string/bookmark_page"
+            android:padding="@dimen/_8sdp"
+            android:src="@drawable/ic_bookmark"
+            app:tint="@color/readerOnBarLight" />
+
+        <ImageView
+            android:id="@+id/btn_settings"
+            android:layout_width="@dimen/_34sdp"
+            android:layout_height="@dimen/_34sdp"
+            android:layout_marginStart="@dimen/_6sdp"
+            android:background="@drawable/bg_reader_icon_button"
+            android:contentDescription="@string/settings"
+            android:padding="@dimen/_8sdp"
+            android:src="@drawable/ic_settings"
+            app:tint="@color/readerOnBarLight" />
+
+    </LinearLayout>
+
+</FrameLayout>

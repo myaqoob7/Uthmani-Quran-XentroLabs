@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Dark emerald gradient of the splash, startup and premium screens -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android" android:shape="rectangle">
+    <gradient
+        android:angle="315"
+        android:centerColor="@color/heroMid"
+        android:endColor="@color/heroEnd"
+        android:startColor="@color/heroStart"
+        android:type="linear" />
+</shape>

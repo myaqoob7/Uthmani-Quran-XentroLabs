@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/lang_item"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginHorizontal="@dimen/language_item_margin_h"
+    android:layout_marginVertical="@dimen/_4sdp"
+    android:background="@drawable/bg_lang_unselected"
+    android:gravity="center_vertical"
+    android:orientation="horizontal"
+    android:paddingHorizontal="@dimen/_12sdp"
+    android:paddingVertical="@dimen/_10sdp">
+
+    <ImageView
+        android:id="@+id/iv_flag"
+        android:layout_width="@dimen/_32sdp"
+        android:layout_height="@dimen/_32sdp"
+        android:background="@drawable/bg_flag_frame"
+        android:importantForAccessibility="no"
+        android:padding="@dimen/_5sdp"
+        tools:srcCompat="@drawable/flag_united_states_america" />
+
+    <com.google.android.material.textview.MaterialTextView
+        android:id="@+id/mtv_language_name"
+        style="@style/Text.Label"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:ellipsize="end"
+        android:maxLines="1"
+        android:paddingHorizontal="@dimen/_12sdp"
+        android:textSize="@dimen/_12ssp"
+        tools:text="English" />
+
+    <ImageView
+        android:id="@+id/iv_lang_checked"
+        android:layout_width="@dimen/_20sdp"
+        android:layout_height="@dimen/_20sdp"
+        android:importantForAccessibility="no"
+        app:srcCompat="@drawable/ic_lang_radio_unchecked" />
+
+</LinearLayout>

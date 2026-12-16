@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "590422866910",
+    "project_id": "uthmani-mushaf",
+    "storage_bucket": "uthmani-mushaf.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:590422866910:android:3790e7c05ae79e95bebb4f",
+        "android_client_info": {
+          "package_name": "com.uthmani.quran.holyquran"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBbRh7DFjyD0bFKMx1HcOFnJoEZCETjoYc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

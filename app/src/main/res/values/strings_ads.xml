@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools" tools:ignore="MissingTranslation">
+
+    <!-- ______________ Ads ______________ -->
+    <string name="loading_advertisement">Loading ad…</string>
+
+    <!-- ______________ Onboarding ______________ -->
+    <string name="get_started">Get Started</string>
+    <string name="onboard_title_home">Your 15 Line Quran</string>
+    <string name="onboard_message_home">Pick up right where you left off and reach every part of the Quran from one home screen.</string>
+    <string name="onboard_title_surah">Browse Surah &amp; Juz</string>
+    <string name="onboard_message_surah">Search all 114 Surahs and 30 Juz by name or number, and keep your favourites close.</string>
+    <string name="onboard_title_reader">Read the Holy Quran</string>
+    <string name="onboard_message_reader">Clear 15 line Mushaf pages with bookmarks, eye shield and horizontal or vertical reading.</string>
+    <string name="onboard_title_mushaf">Choose Your Mushaf</string>
+    <string name="onboard_message_mushaf">Switch between Black &amp; White, Color, colour coded Tajweed and Uthmani pages any time.</string>
+
+    <!-- ______________ Premium ______________ -->
+    <string name="premium">Premium</string>
+    <string name="go_premium">Go Premium</string>
+    <string name="go_premium_message">Remove ads and read the Quran without interruptions.</string>
+    <string name="premium_title">Unlock Premium</string>
+    <string name="premium_message">Enjoy the 15 line Quran without any ads.</string>
+    <string name="premium_feature_1">100% ad-free experience</string>
+    <string name="premium_feature_2">Uninterrupted Quran reading</string>
+    <string name="premium_feature_3">No banners on any screen</string>
+    <string name="premium_feature_4">Support the development of the app</string>
+    <string name="you_got_a_special_offer">You got a special offer</string>
+    <string name="limited_time_only">Limited Time Only</string>
+    <string name="fifty_percent_off">Limited Offer • Get 50% Off</string>
+    <string name="renewal_cancel_privacy">Auto Renewal | Cancel anytime | Privacy Policy</string>
+    <string name="choose_your_plan">Choose Your Plan</string>
+    <string name="most_popular">Most Popular</string>
+    <string name="best_value">Best Value</string>
+    <string name="best_value_save">Best Value • Save</string>
+    <string name="save">Save</string>
+    <string name="weekly">Weekly</string>
+    <string name="monthly">Monthly</string>
+    <string name="yearly">Yearly</string>
+    <string name="week">week</string>
+    <string name="month">month</string>
+    <string name="year">year</string>
+    <string name="start_free_trial">Start Free Trial</string>
+    <string name="days_free_trial_then">Days Free Trial Then</string>
+    <string name="unlock_all_premium_features">Unlock all premium features</string>
+    <string name="get_more_premium_benefits">Get more premium benefits</string>
+    <string name="what_we_offer">What we offer</string>
+    <string name="get_premium">Get Premium</string>
+    <string name="upgrade">Upgrade</string>
+    <string name="manage_subscription">Manage Subscription</string>
+    <string name="view_subscription">View or update your subscription</string>
+    <string name="thanks_for_subscription">Thank you for your premium subscription.</string>
+    <string name="premium_error_title">Oops, something went wrong</string>
+    <string name="premium_error_message">Please check your internet connection and Google Play account, then try again.</string>
+
+    <string name="lifetime">Lifetime</string>
+    <string name="one_time_payment">One-time payment</string>
+    <string name="pay_once_own_forever">Pay once, keep premium forever</string>
+    <string name="you_have_lifetime_access">You Have Lifetime Premium Access</string>
+    <string name="thanks_for_purchase">Thank you for your purchase.</string>
+
+</resources>

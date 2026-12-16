@@ -1,0 +1,47 @@
+{
+  "AdsConfig": {
+    "Ads": [
+      {
+        "type": "banner_home",
+        "isEnabled": 2,
+        "adID": ""
+      },
+      {
+        "type": "banner_features",
+        "isEnabled": 2,
+        "adID": ""
+      },
+      {
+        "type": "native_splash_language",
+        "isEnabled": 1,
+        "adID": ""
+      },
+      {
+        "type": "native_onboarding",
+        "isEnabled": 1,
+        "adID": ""
+      },
+      {
+        "type": "inter_splash_ft",
+        "isEnabled": 1,
+        "adID": ""
+      },
+      {
+        "type": "inter_splash_st",
+        "isEnabled": 1,
+        "adID": ""
+      },
+      {
+        "type": "inter_all",
+        "isEnabled": 1,
+        "adID": "",
+        "counter": 4
+      },
+      {
+        "type": "app_open",
+        "isEnabled": 1,
+        "adID": ""
+      }
+    ]
+  }
+}

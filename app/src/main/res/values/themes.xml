@@ -1,0 +1,254 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+
+    <style name="Base.Theme.UthmaniQuran" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/primary</item>
+        <item name="colorOnPrimary">@color/onPrimary</item>
+        <item name="colorPrimaryContainer">@color/primaryContainer</item>
+        <item name="colorOnPrimaryContainer">@color/onPrimaryContainer</item>
+        <item name="colorSecondary">@color/accent</item>
+        <item name="colorSecondaryContainer">@color/accentContainer</item>
+        <item name="colorOnSecondaryContainer">@color/onAccentContainer</item>
+        <item name="colorSurface">@color/surface</item>
+        <item name="colorOnSurface">@color/onSurface</item>
+        <item name="colorOnSurfaceVariant">@color/textSecondary</item>
+        <item name="colorSurfaceContainer">@color/surface</item>
+        <item name="colorSurfaceContainerLow">@color/surface</item>
+        <item name="colorSurfaceContainerHigh">@color/surface</item>
+        <item name="colorSurfaceContainerHighest">@color/surfaceVariant</item>
+        <item name="colorOutline">@color/stroke</item>
+        <item name="colorOutlineVariant">@color/divider</item>
+        <item name="colorError">@color/error</item>
+        <item name="android:colorBackground">@color/background</item>
+        <item name="android:windowBackground">@color/background</item>
+        <item name="android:statusBarColor">@color/transparent</item>
+        <item name="android:navigationBarColor">@color/transparent</item>
+        <item name="android:windowLightStatusBar">@bool/isLightTheme</item>
+        <item name="android:windowLightNavigationBar" tools:targetApi="o_mr1">@bool/isLightTheme</item>
+        <item name="fontFamily">@font/poppins_regular</item>
+        <item name="android:fontFamily">@font/poppins_regular</item>
+        <item name="materialSwitchStyle">@style/Widget.UthmaniQuran.Switch</item>
+        <item name="bottomSheetDialogTheme">@style/ThemeOverlay.UthmaniQuran.BottomSheet</item>
+        <item name="materialAlertDialogTheme">@style/ThemeOverlay.UthmaniQuran.Dialog</item>
+    </style>
+
+    <style name="Theme.UthmaniQuran" parent="Base.Theme.UthmaniQuran" />
+
+    <!-- Quran reader: always white behind the page, also in dark theme -->
+    <style name="Theme.UthmaniQuran.Reader">
+        <item name="android:windowBackground">@color/readerLight</item>
+    </style>
+
+    <style name="Widget.UthmaniQuran.Switch" parent="Widget.Material3.CompoundButton.MaterialSwitch">
+        <item name="thumbTint">@color/switch_thumb</item>
+        <item name="trackTint">@color/switch_track</item>
+        <item name="trackDecorationTint">@color/switch_track_decoration</item>
+        <!-- Medium size: the Material 3 switch is drawn at 80% -->
+        <item name="android:scaleX">0.8</item>
+        <item name="android:scaleY">0.8</item>
+    </style>
+
+    <style name="ThemeOverlay.UthmaniQuran.BottomSheet" parent="ThemeOverlay.Material3.BottomSheetDialog">
+        <item name="bottomSheetStyle">@style/Widget.UthmaniQuran.BottomSheet</item>
+    </style>
+
+    <style name="Widget.UthmaniQuran.BottomSheet" parent="Widget.Material3.BottomSheet.Modal">
+        <item name="backgroundTint">@color/surface</item>
+        <item name="shapeAppearance">@style/ShapeAppearance.UthmaniQuran.Sheet</item>
+    </style>
+
+    <style name="ShapeAppearance.UthmaniQuran.Sheet" parent="">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSizeTopLeft">28dp</item>
+        <item name="cornerSizeTopRight">28dp</item>
+        <item name="cornerSizeBottomLeft">0dp</item>
+        <item name="cornerSizeBottomRight">0dp</item>
+    </style>
+
+    <!-- Onboarding phone mockup: rounded top, flat bottom (it rises out of the card). -->
+    <style name="ShapeAppearance.Onboard.Phone" parent="">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSizeTopLeft">@dimen/_22sdp</item>
+        <item name="cornerSizeTopRight">@dimen/_22sdp</item>
+        <item name="cornerSizeBottomLeft">0dp</item>
+        <item name="cornerSizeBottomRight">0dp</item>
+    </style>
+
+    <style name="ShapeAppearance.Onboard.Screen" parent="">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSizeTopLeft">@dimen/_17sdp</item>
+        <item name="cornerSizeTopRight">@dimen/_17sdp</item>
+        <item name="cornerSizeBottomLeft">0dp</item>
+        <item name="cornerSizeBottomRight">0dp</item>
+    </style>
+
+    <style name="ThemeOverlay.UthmaniQuran.Dialog" parent="ThemeOverlay.Material3.MaterialAlertDialog">
+        <item name="colorSurface">@color/surface</item>
+        <item name="colorSurfaceContainerHigh">@color/surface</item>
+        <item name="shapeAppearanceCornerExtraLarge">@style/ShapeAppearance.UthmaniQuran.Dialog</item>
+        <item name="materialAlertDialogTitleTextStyle">@style/Dialog.Title</item>
+        <item name="buttonBarPositiveButtonStyle">@style/Dialog.Button</item>
+        <item name="buttonBarNegativeButtonStyle">@style/Dialog.Button.Muted</item>
+    </style>
+
+    <style name="Dialog.Title" parent="MaterialAlertDialog.Material3.Title.Text">
+        <item name="android:fontFamily">@font/poppins_semibold</item>
+        <item name="android:textColor">@color/onSurface</item>
+    </style>
+
+    <style name="Dialog.Button" parent="Widget.Material3.Button.TextButton.Dialog">
+        <item name="android:fontFamily">@font/poppins_semibold</item>
+        <item name="android:textColor">@color/primary</item>
+        <item name="android:textAllCaps">false</item>
+    </style>
+
+    <style name="Dialog.Button.Muted">
+        <item name="android:textColor">@color/textSecondary</item>
+    </style>
+
+    <style name="ShapeAppearance.UthmaniQuran.Dialog" parent="">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">26dp</item>
+    </style>
+
+    <!-- ______________ Text ______________ -->
+    <style name="Text.Display" parent="">
+        <item name="android:fontFamily">@font/poppins_bold</item>
+        <item name="android:textColor">@color/onSurface</item>
+        <item name="android:textSize">@dimen/_22ssp</item>
+        <item name="android:includeFontPadding">false</item>
+        <item name="android:letterSpacing">-0.01</item>
+    </style>
+
+    <style name="Text.Headline" parent="Text.Display">
+        <item name="android:textSize">@dimen/_18ssp</item>
+    </style>
+
+    <style name="Text.Title" parent="">
+        <item name="android:fontFamily">@font/poppins_semibold</item>
+        <item name="android:textColor">@color/onSurface</item>
+        <item name="android:textSize">@dimen/_14ssp</item>
+        <item name="android:includeFontPadding">false</item>
+    </style>
+
+    <style name="Text.Body" parent="">
+        <item name="android:fontFamily">@font/poppins_regular</item>
+        <item name="android:textColor">@color/onSurface</item>
+        <item name="android:textSize">@dimen/_11ssp</item>
+        <item name="android:includeFontPadding">false</item>
+    </style>
+
+    <style name="Text.Label" parent="Text.Body">
+        <item name="android:fontFamily">@font/poppins_medium</item>
+    </style>
+
+    <style name="Text.Caption" parent="Text.Body">
+        <item name="android:textColor">@color/textSecondary</item>
+        <item name="android:textSize">@dimen/_9ssp</item>
+    </style>
+
+    <style name="Text.Overline" parent="Text.Body">
+        <item name="android:fontFamily">@font/poppins_semibold</item>
+        <item name="android:textColor">@color/accentText</item>
+        <item name="android:textSize">@dimen/_8ssp</item>
+        <item name="android:letterSpacing">0.14</item>
+        <item name="android:textAllCaps">true</item>
+    </style>
+
+    <style name="Text.Section" parent="Text.Overline">
+        <item name="android:textColor">@color/primary</item>
+        <item name="android:textSize">@dimen/_9ssp</item>
+        <item name="android:letterSpacing">0.1</item>
+    </style>
+
+    <!-- Surah names in Arabic -->
+    <style name="Text.Arabic" parent="">
+        <item name="android:fontFamily">serif</item>
+        <item name="android:textColor">@color/primary</item>
+        <item name="android:textSize">@dimen/_15ssp</item>
+        <item name="android:textDirection">rtl</item>
+        <item name="android:includeFontPadding">true</item>
+    </style>
+
+    <!-- ______________ Buttons ______________ -->
+    <style name="Button.Primary" parent="Widget.Material3.Button">
+        <item name="android:minHeight">@dimen/_44sdp</item>
+        <!-- 3D face with a darker lower edge; the drawable carries the shape -->
+        <item name="android:background">@drawable/bg_button_primary</item>
+        <item name="backgroundTint">@null</item>
+        <item name="android:paddingBottom">@dimen/_4sdp</item>
+        <item name="android:textColor">@color/onPrimary</item>
+        <item name="iconTint">@color/onPrimary</item>
+        <item name="android:fontFamily">@font/poppins_semibold</item>
+        <item name="android:textSize">@dimen/_12ssp</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="android:letterSpacing">0.01</item>
+        <item name="cornerRadius">@dimen/_14sdp</item>
+        <item name="android:insetTop">0dp</item>
+        <item name="android:insetBottom">0dp</item>
+    </style>
+
+    <!-- Gold call to action on the dark emerald screens -->
+    <style name="Button.Gold" parent="Button.Primary">
+        <item name="android:background">@drawable/bg_button_gold</item>
+        <item name="android:textColor">@color/heroEnd</item>
+        <item name="iconTint">@color/heroEnd</item>
+    </style>
+
+    <style name="Button.Outlined" parent="Widget.Material3.Button.OutlinedButton">
+        <item name="android:minHeight">@dimen/_44sdp</item>
+        <item name="android:textColor">@color/primary</item>
+        <item name="strokeColor">@color/stroke</item>
+        <item name="android:fontFamily">@font/poppins_semibold</item>
+        <item name="android:textSize">@dimen/_12ssp</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="cornerRadius">@dimen/_14sdp</item>
+        <item name="android:insetTop">0dp</item>
+        <item name="android:insetBottom">0dp</item>
+    </style>
+
+    <style name="Button.Icon" parent="">
+        <item name="android:layout_width">@dimen/_36sdp</item>
+        <item name="android:layout_height">@dimen/_36sdp</item>
+        <item name="android:padding">@dimen/_9sdp</item>
+        <item name="android:background">@drawable/bg_icon_button</item>
+        <item name="android:scaleType">fitCenter</item>
+        <item name="tint">@color/onSurface</item>
+    </style>
+
+    <!-- Round glass button on the dark emerald header -->
+    <style name="Button.Icon.Hero">
+        <item name="android:background">@drawable/bg_hero_icon_button</item>
+        <item name="tint">@color/onHero</item>
+    </style>
+
+    <!-- ______________ Go to page keypad ______________ -->
+    <style name="Keypad.Key" parent="">
+        <item name="android:layout_width">0dp</item>
+        <item name="android:layout_height">@dimen/keypad_key_height</item>
+        <item name="android:layout_columnWeight">1</item>
+        <item name="android:layout_margin">@dimen/_4sdp</item>
+        <item name="android:background">@drawable/bg_keypad_key</item>
+        <item name="android:gravity">center</item>
+        <item name="android:fontFamily">@font/poppins_semibold</item>
+        <item name="android:textColor">@color/onSurface</item>
+        <item name="android:textSize">@dimen/_16ssp</item>
+        <item name="android:scaleType">centerInside</item>
+    </style>
+
+    <!-- ______________ Reader bottom bar action ______________ -->
+    <style name="Reader.Action" parent="">
+        <item name="android:layout_width">0dp</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_weight">1</item>
+        <item name="android:background">?attr/selectableItemBackgroundBorderless</item>
+        <item name="android:drawablePadding">@dimen/_3sdp</item>
+        <item name="android:fontFamily">@font/poppins_medium</item>
+        <item name="android:gravity">center</item>
+        <item name="android:paddingVertical">@dimen/_6sdp</item>
+        <item name="android:textColor">@color/readerOnBarLight</item>
+        <item name="android:textSize">@dimen/_8ssp</item>
+        <item name="android:maxLines">1</item>
+        <item name="android:ellipsize">end</item>
+        <item name="drawableTint">@color/readerOnBarLight</item>
+    </style>
+</resources>

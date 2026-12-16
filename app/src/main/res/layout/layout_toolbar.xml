@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Emerald header of the inner screens: back and title on one line, an optional action -->
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/toolbar_root"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@drawable/bg_hero_header">
+
+    <com.uthmani.quran.holyquran.utils.views.IslamicPatternView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent" />
+
+    <LinearLayout
+        android:id="@+id/toolbar_content"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:paddingStart="@dimen/_12sdp"
+        android:paddingTop="@dimen/toolbar_padding_top"
+        android:paddingEnd="@dimen/_16sdp"
+        android:paddingBottom="@dimen/_18sdp">
+
+        <ImageView
+            android:id="@+id/btn_back"
+            style="@style/Button.Icon.Hero"
+            android:contentDescription="@string/back"
+            android:src="@drawable/ic_back" />
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="@dimen/_12sdp"
+            android:layout_weight="1"
+            android:orientation="vertical">
+
+            <com.google.android.material.textview.MaterialTextView
+                android:id="@+id/toolbar_title"
+                style="@style/Text.Title"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:ellipsize="end"
+                android:maxLines="1"
+                android:textColor="@color/onHero"
+                android:textSize="@dimen/_16ssp"
+                tools:text="Surah Index" />
+
+            <com.google.android.material.textview.MaterialTextView
+                android:id="@+id/toolbar_subtitle"
+                style="@style/Text.Caption"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:ellipsize="end"
+                android:maxLines="1"
+                android:textColor="@color/onHeroSecondary"
+                android:visibility="gone"
+                tools:text="114 Surahs"
+                tools:visibility="visible" />
+        </LinearLayout>
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btn_action"
+            style="@style/Button.Gold"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="@dimen/_8sdp"
+            android:minHeight="@dimen/_34sdp"
+            android:paddingHorizontal="@dimen/_14sdp"
+            android:textSize="@dimen/_11ssp"
+            android:visibility="gone"
+            tools:text="Apply"
+            tools:visibility="visible" />
+    </LinearLayout>
+</FrameLayout>

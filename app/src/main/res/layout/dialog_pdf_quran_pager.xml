@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:paddingHorizontal="@dimen/_16sdp"
+    android:paddingBottom="@dimen/_16sdp">
+
+    <View
+        android:layout_width="@dimen/_36sdp"
+        android:layout_height="@dimen/_4sdp"
+        android:layout_gravity="center_horizontal"
+        android:layout_marginTop="@dimen/_10sdp"
+        android:background="@drawable/bg_sheet_handle" />
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:paddingTop="@dimen/_10sdp">
+
+        <com.google.android.material.textview.MaterialTextView
+            android:id="@+id/mtv_title"
+            style="@style/Text.Title"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:text="@string/go_to_page"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toStartOf="@+id/btn_close"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <ImageView
+            android:id="@+id/btn_close"
+            style="@style/Button.Icon"
+            android:contentDescription="@string/close"
+            android:src="@drawable/ic_close"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+    <com.google.android.material.textview.MaterialTextView
+        android:id="@+id/mtv_custom_counter"
+        style="@style/Text.Headline"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/_56sdp"
+        android:layout_marginTop="@dimen/_10sdp"
+        android:background="@drawable/bg_input_display"
+        android:gravity="center"
+        android:textColor="@color/primary"
+        android:textColorHint="@color/textTertiary"
+        android:textSize="@dimen/_24ssp" />
+
+    <GridLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/_12sdp"
+        android:columnCount="3"
+        android:useDefaultMargins="false">
+
+        <TextView android:id="@+id/btn_1" style="@style/Keypad.Key" android:text="1" />
+        <TextView android:id="@+id/btn_2" style="@style/Keypad.Key" android:text="2" />
+        <TextView android:id="@+id/btn_3" style="@style/Keypad.Key" android:text="3" />
+        <TextView android:id="@+id/btn_4" style="@style/Keypad.Key" android:text="4" />
+        <TextView android:id="@+id/btn_5" style="@style/Keypad.Key" android:text="5" />
+        <TextView android:id="@+id/btn_6" style="@style/Keypad.Key" android:text="6" />
+        <TextView android:id="@+id/btn_7" style="@style/Keypad.Key" android:text="7" />
+        <TextView android:id="@+id/btn_8" style="@style/Keypad.Key" android:text="8" />
+        <TextView android:id="@+id/btn_9" style="@style/Keypad.Key" android:text="9" />
+
+        <ImageView
+            android:id="@+id/btn_backspace"
+            style="@style/Keypad.Key"
+            android:contentDescription="@string/delete"
+            android:padding="@dimen/_14sdp"
+            android:src="@drawable/ic_backspace"
+            app:tint="@color/onSurface" />
+
+        <TextView android:id="@+id/btn_0" style="@style/Keypad.Key" android:text="0" />
+
+        <ImageView
+            android:id="@+id/btn_done"
+            style="@style/Keypad.Key"
+            android:background="@drawable/bg_keypad_done"
+            android:contentDescription="@string/done"
+            android:padding="@dimen/_14sdp"
+            android:src="@drawable/ic_check_circle"
+            app:tint="@color/onPrimary" />
+    </GridLayout>
+
+</LinearLayout>

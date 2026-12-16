@@ -1,0 +1,160 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Common -->
+    <string name="continue_text">Teruskan</string>
+    <string name="cancel">Batal</string>
+    <string name="delete">Padam</string>
+    <string name="retry">Cuba lagi</string>
+    <string name="done">Selesai</string>
+    <string name="close">Tutup</string>
+    <string name="open_text">Buka</string>
+    <string name="download">Muat turun</string>
+    <string name="downloading">Memuat turun…</string>
+    <string name="downloaded">Dimuat turun</string>
+    <string name="selected">Dipilih</string>
+    <string name="use_this">Guna ini</string>
+    <string name="enter">Pergi</string>
+    <string name="loading">Memuatkan…</string>
+    <string name="percentage">%1$d%%</string>
+
+    <!-- Startup -->
+    <string name="select_language">Pilih bahasa anda</string>
+    <string name="select_language_desc">Anda boleh menukarnya bila-bila masa dalam Tetapan</string>
+
+    <!-- Home -->
+    <string name="nav_quran">Al-Quran</string>
+    <string name="nav_settings">Tetapan</string>
+    <string name="assalamu_alaikum">Assalamualaikum</string>
+    <string name="continue_reading">Teruskan membaca</string>
+    <string name="start_reading">Mula membaca</string>
+    <string name="juz_page">Juzuk %1$d · Halaman %2$d</string>
+    <string name="mushaf_style">Gaya mushaf</string>
+    <string name="mushaf_style_desc">Pilih gaya pilihan anda</string>
+    <string name="change">Tukar</string>
+    <string name="tab_surah">Surah</string>
+    <string name="tab_juz">Juzuk</string>
+    <string name="tab_favorite">Kegemaran</string>
+    <string name="browse_quran">Layari Al-Quran</string>
+    <string name="last_read">Bacaan terakhir</string>
+    <string name="resume">Sambung</string>
+    <string name="go_to_page_desc">Lompat mengikut nombor</string>
+    <string name="search">Cari</string>
+    <string name="search_hint">Cari mengikut nama atau nombor</string>
+    <string name="no_results">Tiada hasil ditemui</string>
+    <string name="mushaf_not_downloaded_title">%1$s belum dimuat turun</string>
+    <string name="mushaf_not_downloaded_desc">Muat turun %1$s dahulu untuk membaca dalam gaya ini, atau terus gunakan %2$s yang sudah ada pada peranti anda.</string>
+    <string name="use_default">Guna lalai</string>
+    <string name="surah_count">114 Surah</string>
+    <string name="juz_count">30 Juzuk</string>
+    <string name="favorites_desc">Surah &amp; Juzuk disimpan</string>
+    <string name="surah_subtitle">%1$s · %2$d Ayat</string>
+    <string name="page_no">Halaman %1$d</string>
+    <string name="no_favorites">Tiada kegemaran lagi</string>
+    <string name="no_favorites_desc">Ketik bintang pada mana-mana Surah atau Juzuk untuk menyimpannya di sini.</string>
+    <string name="header_surah">Surah</string>
+    <string name="header_juz">Juzuk</string>
+    <string name="juz_number">Juzuk %1$d</string>
+    <string name="default_surah">Surah</string>
+
+    <!-- Mushaf formats -->
+    <string name="black_white">Hitam Putih</string>
+    <string name="colored_quran">Berwarna</string>
+    <string name="tajweed_quran">Tajwid</string>
+    <string name="black_white_desc">Mushaf 15 baris klasik · muat turun ringan</string>
+    <string name="colored_quran_desc">Halaman berwarna dengan serlahan lembut</string>
+    <string name="tajweed_quran_desc">Hukum tajwid berkod warna</string>
+    <string name="choose_mushaf">Pilih Mushaf</string>
+    <string name="choose_mushaf_desc">Hitam Putih dimuat turun secara lalai. Muat turun Berwarna atau Tajwid bila-bila masa.</string>
+    <string name="remove_quran_title">Buang %1$s?</string>
+    <string name="remove_quran_desc">Halaman yang dimuat turun akan dipadam daripada peranti ini. Anda boleh memuat turunnya semula bila-bila masa.</string>
+
+    <!-- Download -->
+    <string name="preparing_quran">Menyediakan Al-Quran anda</string>
+    <string name="preparing_quran_desc">Memuat turun halaman %1$s. Ini hanya berlaku sekali.</string>
+    <string name="download_failed">Muat turun gagal</string>
+    <string name="download_failed_desc">Sila semak sambungan internet anda dan cuba lagi.</string>
+    <string name="no_internet">Tiada sambungan internet</string>
+    <string name="default_download_banner">Memuat turun Al-Quran Hitam Putih…</string>
+
+    <!-- Reader -->
+    <string name="horizontal">Mendatar</string>
+    <string name="vertical">Menegak</string>
+    <string name="eye_shield">Pelindung mata</string>
+    <string name="night">Malam</string>
+    <string name="day">Siang</string>
+    <string name="settings">Tetapan</string>
+    <string name="go_to_page">Pergi ke halaman</string>
+    <string name="page_x">Halaman %1$d</string>
+    <string name="reading_settings">Tetapan bacaan</string>
+    <string name="quick_toolbar">Bar alat pantas</string>
+    <string name="quick_toolbar_desc">Tunjukkan kawalan apabila halaman dibuka</string>
+    <string name="page_vibration">Getaran halaman</string>
+    <string name="page_vibration_desc">Bergetar lembut semasa menyelak halaman</string>
+    <string name="page_sound">Bunyi halaman</string>
+    <string name="page_sound_desc">Mainkan bunyi kertas semasa menyelak halaman</string>
+    <string name="keep_screen_on">Kekalkan skrin hidup</string>
+    <string name="keep_screen_on_desc">Elakkan skrin tidur semasa membaca</string>
+    <string name="page_range">Halaman %1$d – %2$d</string>
+
+    <!-- Settings -->
+    <string name="general">Umum</string>
+    <string name="language">Bahasa</string>
+    <string name="theme">Tema</string>
+    <string name="theme_system">Lalai sistem</string>
+    <string name="theme_light">Cerah</string>
+    <string name="theme_dark">Gelap</string>
+    <string name="reading">Bacaan</string>
+    <string name="support_us">Sokongan</string>
+    <string name="feedback">Maklum balas</string>
+    <string name="feedback_desc">Beritahu kami cara untuk menambah baik</string>
+    <string name="rate_us">Beri penilaian</string>
+    <string name="rate_us_desc">Penilaian anda membantu orang lain menemui aplikasi ini</string>
+    <string name="share_app">Kongsi aplikasi</string>
+    <string name="share_app_desc">Kongsi pahala dengan keluarga dan rakan</string>
+    <string name="privacy_policy">Dasar privasi</string>
+    <string name="about">Perihal</string>
+    <string name="version">Versi %1$s</string>
+    <string name="feedback_subject">Maklum balas: %1$s</string>
+    <string name="no_app_found">Tiada aplikasi ditemui untuk melengkapkan tindakan ini</string>
+    <string name="exit_title">Tinggalkan aplikasi?</string>
+    <string name="exit_desc">Semoga Allah menerima bacaan anda.</string>
+    <string name="exit">Keluar</string>
+    <string name="search_language"><![CDATA[Cari bahasa]]></string>
+    <string name="nothing_found"><![CDATA[Tiada hasil]]></string>
+    <string name="apply"><![CDATA[Guna]]></string>
+    <string name="next">Seterusnya</string>
+    <string name="uthmani_script">Uthmani</string>
+    <string name="uthmani_script_desc">Uthmani script used across the Arab world</string>
+
+    <!-- Download states -->
+    <string name="downloading_quran">Memuat turun Al-Quran anda</string>
+    <string name="download_connecting">Menyambung ke Google Play…</string>
+    <string name="download_finishing">Menyediakan halaman…</string>
+    <string name="download_tip_internet">Pastikan internet kekal dihidupkan sehingga muat turun selesai</string>
+    <string name="download_tip_background">Anda boleh kembali, muat turun diteruskan</string>
+    <string name="download_tip_offline">Selepas ini, baca bila-bila masa tanpa internet</string>
+    <string name="download_slow">Muat turun mengambil masa lebih lama daripada biasa. Semak sambungan internet, kemudian cuba lagi atau mulakan semula apl.</string>
+    <string name="issue_offline_desc">Halaman Al-Quran belum dimuat turun. Sila hidupkan Wi-Fi atau data mudah alih. Muat turun akan bermula secara automatik.</string>
+    <string name="issue_storage_title">Storan tidak mencukupi</string>
+    <string name="issue_storage_desc">Sila kosongkan sekurang-kurangnya %1$d MB pada peranti anda untuk memuat turun Al-Quran, kemudian cuba lagi.</string>
+    <string name="issue_wifi_title">Menunggu Wi-Fi</string>
+    <string name="issue_wifi_desc">Muat turun dijeda. Sambung ke Wi-Fi, atau teruskan dengan data mudah alih.</string>
+    <string name="issue_play_title">Google Play tidak memberi respons</string>
+    <string name="issue_play_desc">Halaman Al-Quran dimuat turun melalui Google Play. Pastikan apl dipasang dari Google Play, kemudian cuba lagi atau mulakan semula apl.</string>
+    <string name="issue_failed_title">Al-Quran belum dimuat turun</string>
+    <string name="issue_failed_desc">Muat turun terganggu. Semak sambungan internet dan cuba lagi. Jika masih gagal, mulakan semula apl.</string>
+    <string name="how_to_fix">Cara membetulkannya</string>
+    <string name="step_internet">Hidupkan Wi-Fi atau data mudah alih</string>
+    <string name="step_storage">Pastikan peranti mempunyai ruang kosong</string>
+    <string name="step_restart">Cuba lagi, atau mulakan semula apl</string>
+    <string name="internet_settings">Buka tetapan internet</string>
+    <string name="free_up_space">Kosongkan ruang</string>
+    <string name="open_google_play">Buka Google Play</string>
+    <string name="use_mobile_data">Guna data mudah alih</string>
+    <string name="restart_app">Mulakan semula apl</string>
+    <string name="banner_not_downloaded">Al-Quran belum dimuat turun</string>
+    <string name="banner_turn_on_internet">Hidupkan internet untuk memuat turun</string>
+    <string name="download_still_failing">Masih belum dimuat turun. Tunggu sebentar dan cuba lagi, atau mulakan semula apl.</string>
+    <string name="issue_error_code">Kod ralat: %1$d</string>
+</resources>
