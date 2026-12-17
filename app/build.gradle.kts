@@ -16,8 +16,8 @@ android {
         applicationId = "com.uthmani.quran.holyquran"
         minSdk = 24
         targetSdk = 37
-        versionCode = 1
-        versionName = "1.0.1"
+        versionCode = 2
+        versionName = "1.0.2"
 
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
     }
@@ -47,7 +47,7 @@ android {
                 getDefaultProguardFile("proguard-android-optimize.txt"),
                 "proguard-rules.pro"
             )
-            resValue("string", "admob_app_id", "ca-app-pub-3940256099942544~3347511713")
+            resValue("string", "admob_app_id", "ca-app-pub-5202211159944472~5488148169")
         }
         debug {
             isMinifyEnabled = false

@@ -4,43 +4,43 @@
       {
         "type": "banner_home",
         "isEnabled": 2,
-        "adID": ""
+        "adID": "ca-app-pub-5202211159944472/7786687644"
       },
       {
         "type": "banner_features",
         "isEnabled": 2,
-        "adID": ""
+        "adID": "ca-app-pub-5202211159944472/6609658141"
       },
       {
         "type": "native_splash_language",
         "isEnabled": 1,
-        "adID": ""
+        "adID": "ca-app-pub-5202211159944472/9133905822"
       },
       {
         "type": "native_onboarding",
         "isEnabled": 1,
-        "adID": ""
+        "adID": "ca-app-pub-5202211159944472/6344090950"
       },
       {
         "type": "inter_splash_ft",
         "isEnabled": 1,
-        "adID": ""
+        "adID": "ca-app-pub-5202211159944472/2757722243"
       },
       {
         "type": "inter_splash_st",
         "isEnabled": 1,
-        "adID": ""
+        "adID": "ca-app-pub-5202211159944472/2757722243"
       },
       {
         "type": "inter_all",
         "isEnabled": 1,
-        "adID": "",
+        "adID": "ca-app-pub-5202211159944472/3690007457",
         "counter": 4
       },
       {
         "type": "app_open",
         "isEnabled": 1,
-        "adID": ""
+        "adID": "ca-app-pub-5202211159944472/8525054244"
       }
     ]
   }
